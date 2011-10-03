@@ -1,6 +1,6 @@
 # What's &micro;F got on XML?
 
-Decisions, decisions. Therein lies the reason why convention over configuration is so bloody great, precisely because it requires fewer decisions. [Syckle](http://proutils.rubyforge.org/syckle), my humble build tool, outputs log files. Yea, logs are good. But the decision I have to make is, "in what format?"
+Decisions, decisions. Therein lies the reason why convention over configuration is so bloody great, precisely because it requires fewer decisions. [Syckle](http://detroit.github.com/detroit), my awesome build tool, outputs log files. Yea, logs are good. But the decision I have to make is, "in what format?"
 
 Now old-school would just put out some asterisk-studded text files with plenty of precise timestamps, maybe some nice long lines of dashes to divide things up. No doubt these files are easy to access and fairly readable. We like out text files. But hey wait. This is the age of magical markups. At the very least we can coax that log into a Wiki-tongue. For us Rubyists, we have rdoc, markdown and textile's just a few gemy fingertips away. These formats can be even easier to read thanks to structural consistency from log to log. Plus, fire-up a web server and we can get some really nice looking HTML too. That's the beauty of Wiki Wiki markup after all.
 
