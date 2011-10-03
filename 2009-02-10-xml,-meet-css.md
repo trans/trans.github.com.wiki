@@ -4,9 +4,7 @@ In a [previous post](http://tigerops.org/2009/01/mf-vs-xml.html), I point out th
 
 This display style led me to think about semantic structure again. If we can designate that a <code>div</code> is a <code>table</code> structure via CSS, then why not any structure? And if <code>div</code>s, why not any tag? If we were able to do that, then semantic structure could be specified solely through CSS. And our HTML pages could go from rather simple, repetitive occurrences of <code>div</code> to ... can you guess?... pure XML.
 
-Let's got through it step by step. Here some HTML:
-
-  [gist id=61726]
+Let's got through it step by step. Here some HTML [gist id=61726]:
 
 ```xml
     <table class="ages">
@@ -15,9 +13,7 @@ Let's got through it step by step. Here some HTML:
     </table>
 ```
 
-Now with CSS 3:
-
-  [gist id=61729]
+Now with CSS 3 [gist id=61729]:
 
 ```xml
     <div class="ages">
@@ -31,9 +27,7 @@ Now with CSS 3:
        .age { display: table-cell; }
 ```
 
-Of course no one would recommend doing this to something that really is a table of data. But bare with me, because now we are coming full circle:
-
-  [gist id=61730]
+Of course no one would recommend doing this to something that really is a table of data. But bare with me, because now we are coming full circle [gist id=61730]:
 
 ```xml
     <ages>
