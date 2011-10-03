@@ -1,4 +1,4 @@
-# Ruby APO Made Easy
+# Ruby AOP Made Easy
 
 ## Quick Recap
 
