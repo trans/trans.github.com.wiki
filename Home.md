@@ -3,7 +3,7 @@ Welcome to the 7ranscode Wiki!
 ## 2011
 
 * [[2011 10 02 String IOU]]
-* [[2011 09 10 Is it an Attribute?]]
+* [[2011 09 10 Is it an Attribute]]
 * [[2011 07 09 We Don't Need No Stinking Modules]]
 
 ## 2010
@@ -23,7 +23,7 @@ Welcome to the 7ranscode Wiki!
 ## 2009
 
 * [[2009 12 13 A Failure of Precedence]]
-* [[2009 10 26 Quiet Revolt Against the FHS?]]
+* [[2009 10 26 Quiet Revolt Against the FHS]]
 * [[2009 10 23 A Proper Require]]
 * [[2009 06 07 WxRuby for the Lazy]]
 * [[2009 02 10 XML meet CSS]]
