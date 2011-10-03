@@ -26,7 +26,7 @@ Welcome to the 7ranscode Wiki!
 * [[2009 10 26 Quiet Revolt Against the FHS?]]
 * [[2009 10 23 A Proper Require]]
 * [[2009 06 07 WxRuby for the Lazy]]
-* [[2009 02 10 XML, meet CSS]]
+* [[2009 02 10 XML meet CSS]]
 * [[2009 01 24 What's uf got on xml]]
 
 ## 2008
