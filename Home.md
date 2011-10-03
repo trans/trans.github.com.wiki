@@ -1,10 +1,34 @@
-Welcome to the trans.github.com wiki!
+Welcome to the 7ranscode Wiki!
 
-* [[2011 07 09 We Don't Need No Stinking Modules]]
+* [[2011 10 02 String IOU]]
 * [[2011 09 10 Is it an Attribute?]]
+* [[2011 07 09 We Don't Need No Stinking Modules]]
+
+* [[2010 10 13 Ruby AOP Made Simple]]
+* [[2010 06 02 XDG Next Generation]]
+* [[2010 05 19 A Second Look at Bundler]]
+* [[2010 05 15 Gem Crazy]]
+* [[2010 05 13 Directory-based Configuration]]
+* [[2010 04 13 A Case for Module Inheritance]]
+* [[2010 03 20 GUtopIa Revisited]]
+* [[2010 02 25 Code Identity]]
+* [[2010 02 14 Mocking Mocks]]
+* [[2010 02 08 Those Damn Version Numbers]]
+* [[2010 02 04 Trygve Reenskaug's DCI Architecture]]
+
+* [[2009 12 13 A Failure of Precedence]]
+* [[2009 10 26 Quiet Revolt Against the FHS?]]
 * [[2009 10 23 A Proper Require]]
+* [[2009 06 07 WxRuby for the Lazy]]
+* [[2009 02 10 XML, meet CSS]]
+* [[2009 01 24 What's &micro;F got on XML?]]
+
+* [[2008 11 04 The YADSL Rule]]
+* [[2008 10 06 This Old Hash]]
 * [[2008 09 28 If and OOPy If]]
+* [[2008 09 12 Taskable]]
 
 ## Drafts
 
-[[DRAFT 2011 08 19]]
+* [[DRAFT 2011 08 19]]
+* [[DRAFT 2011 05 05 A New Programming Language]]
