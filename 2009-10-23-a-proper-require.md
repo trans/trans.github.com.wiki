@@ -86,3 +86,10 @@ I believe Minero Aoki has completed his work on Setup.rb, as there has not been 
 in some time. A while ago, I [forked Setup.rb](http://github.com/proutils/setup) in order to make it a stand-alone package that can be installed via RubyGems. Since then I have continued it's development, working on few aspects of the system such as using optparse.rb for command-line parsing, removing the (unused) multi-package feature, adding doc/ installation and most recenty I started to rewrite the install code to be atomic (would love some assistance on that, btw!).
 
 With the advent of RubyGems, `setup.rb` is not as widely needed as it once was (though it still gets used in some cases). Yet the ground work it laid is still with us, and should be understood if one wishes to be an effective Ruby programmer.
+
+---
+title      : A Proper Require
+author     : trans
+categories : [ruby, require]
+date       : 2009-10-23
+layout     : post
