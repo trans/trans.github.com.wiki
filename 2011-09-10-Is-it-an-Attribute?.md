@@ -1,3 +1,5 @@
+# Is it an Attribute?
+
 What exactly is an attribute? From the standpoint of OOP, a Ruby attribute is 
 intended to be what is generally referred to as an <i>accessor method</i>.
 An accessor method is a means of direct access to an object's underlying state.
