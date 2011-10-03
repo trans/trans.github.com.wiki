@@ -1,4 +1,3 @@
-
 What exactly is an attribute? From the standpoint of OOP, a Ruby attribute is 
 intended to be what is generally referred to as an <i>accessor method</i>.
 An accessor method is a means of direct access to an object's underlying state.
@@ -22,9 +21,11 @@ methods, when then is a method an attribute or not an attribute?  For instance:
 Is `#x` an attribute in this example since it results in the exact same 
 class definition as:
 
+```ruby
     class Foo
       attr :x
     end
+```
 
 It would seem to be, but neither RDoc or YARD will document it as such, even though
 both list attributes of a class.
