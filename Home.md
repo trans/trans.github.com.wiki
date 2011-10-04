@@ -2,6 +2,7 @@ Welcome to the 7ranscode Wiki!
 
 ## 2011
 
+* [[2011 10 04 Do You Know Denumerable]]
 * [[2011 10 02 String IOU]]
 * [[2011 09 10 Is it an Attribute]]
 * [[2011 07 09 We Don't Need No Stinking Modules]]
