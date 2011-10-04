@@ -69,12 +69,12 @@ overhead of the pure Ruby implementation, or the extraneous brackets.
 In all my years of coding Ruby, it seems to me, these are the the clearest
 omissions that I have repeatedly found need. And so concluded that they really
 should be a part of Ruby proper. And as much as I owe Ruby's String class for all
-the tiem saving methods it provides, in this case, as often as I've had copy and
+the time saving methods it provides, in this case, as often as I've had copy and
 paste or add a dependency to 'facets' just to get these methods, I think the
-String class owes me one ;)
+String class owes me one!
 
 ---
-title      : String IOU
+title      : String Indenture
 author     : trans
 categories : [string, ruby]
 date       : 2011-10-02
