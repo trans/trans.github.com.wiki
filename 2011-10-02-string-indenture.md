@@ -1,4 +1,4 @@
-# String IOU
+# String Indenture
 
 One of the great things about Ruby is the extensive collection of methods
 available to the core classes. Of these the String class reigns supreme with
