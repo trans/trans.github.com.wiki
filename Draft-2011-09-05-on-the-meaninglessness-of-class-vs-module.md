@@ -14,7 +14,7 @@ In the spirit of the Halloween season, lets take a fun example, the Warewolf. Le
       end
     end
 
-Now what about a Warewolf? Half-man and half-wolf, what superclass do we use in its case? Most classes have clear superclass, but some, such as our warewolf, it is not so clear cut. Perhaps we decide that a warewolf in our universe is more like a wolf then a man, so:
+Now what about a Warewolf? Half-man and half-wolf, what superclass do we use in its case? Most classes have clear superclass, but some, such as our warewolf, it is not so clear cut. Perhaps we decide that a warewolf in our universe is more like a wolf than a man, so:
 
     class Warewolf < Wolf
     end
