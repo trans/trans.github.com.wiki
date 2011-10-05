@@ -1,4 +1,4 @@
-# On the Meaninglessness of Class vs Module
+# Fear Not the Wereclass
 
 **DRAFT**
 
@@ -24,14 +24,14 @@ In the spirit of the Halloween season, lets take a fun example, the Warewolf. Le
     end
 ```
 
-Now what about a Warewolf? Half-man and half-wolf, what superclass do we use in its case? Most classes have clear superclass, but some, such as our warewolf, it is not so clear cut. Perhaps we decide that a warewolf in our universe is more like a wolf than a man, so:
+Now what about a Werewolf? Half-man and half-wolf, what superclass do we use in its case? Most classes have clear superclass, but some, such as our werewolf, it is not so clear cut. Perhaps we decide that a werewolf in our universe is more like a wolf than a man, so:
 
 ```ruby
-    class Warewolf < Wolf
+    class Werewolf < Wolf
     end
 ```
 
-But we are still left to add Man's qualites to our Warewolf. Ruby gives us easy way to do this given our original classes. So we are forced to refactor the former Man class into a module, like:
+But we are still left to add Man's qualites to our Werewolf. Ruby gives us no easy way to do this given our original classes. So we are forced to refactor the former Man class into a module, like:
 
 ```ruby
     module ManLike
@@ -47,7 +47,7 @@ But we are still left to add Man's qualites to our Warewolf. Ruby gives us easy 
       include ManLike
     end
 
-    class Warewolf < Wolf
+    class Werewolf < Wolf
       include ManLike
     end
 ```
@@ -55,8 +55,8 @@ But we are still left to add Man's qualites to our Warewolf. Ruby gives us easy 
 Well there you go, a bit long winded perhaps, but it does the deed. But, hang on. It appears things are a bit worse off than we might have suspected. We thought by using Wolf as the superclass we were saying a warewolf is essentially a wolf, but with some man like qualities. Surely that is what it must mean for a Warewolf to be a subclass of a Wolf. Unfortunately we would be wrong. When we ask a warewolf to `give_chase`, we discover it is doing it in quite the mainly way, not the wolfly way.
 
 ```ruby
-    warewolf = Warewolf.new
-    warewold.give_chase  #=> "After it!"
+    werewolf = Werewolf.new
+    werewold.give_chase  #=> "After it!"
 ```
 
 Oh dear, that's not good. The difference lies in the order of lookup. If two methods conflict, guess which one takes precedence? Would you be suprised to know that is not the superclass, but the rather the mixin?
@@ -77,7 +77,7 @@ Well, it doesn't make a great deal of sense, but clearly we have no choice, we m
       include WolfLike
     end
 
-    class Warewolf < Man
+    class Werewolf < Man
       include WolfLike
     end
 ```
