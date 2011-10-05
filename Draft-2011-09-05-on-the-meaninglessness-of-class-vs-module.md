@@ -5,12 +5,20 @@
 In the spirit of the Halloween season, lets take a fun example, the Warewolf. Let us say we already have classes for Man and Wolf at our dispossal --some smart programmer already did the hard work for use and developed definitive representations:
 
     class Man
-      def stand_upright
+      def shoot_gun
+        puts "Bang!"
+      end
+      def give_chase
+        puts "After it!"
       end
     end
 
     class Wolf
       def howl
+        puts "Awoooooooo"
+      end
+      def give_chase
+        puts "Woosh!"
       end
     end
 
@@ -19,15 +27,14 @@ Now what about a Warewolf? Half-man and half-wolf, what superclass do we use in 
     class Warewolf < Wolf
     end
 
-But we are still left to add Man's qualites to our Warewolf. Ruby gives us no way to do this given our original classes, requiring us to refactor the former classes into modules, something like:
+But we are still left to add Man's qualites to our Warewolf. Ruby gives us easy way to do this given our original classes. So we are forced to refactor the former Man class into a module, like:
 
     module ManLike
-      def stand_upright
+      def shoot_gun
+        puts "Bang!"
       end
-    end
-
-    module WolfLike
-      def howl
+      def give_chase
+        puts "After it!"
       end
     end
 
@@ -35,27 +42,43 @@ But we are still left to add Man's qualites to our Warewolf. Ruby gives us no wa
       include ManLike
     end
 
-    class Wolf
-      include WolfLike
-    end
-
     class Warewolf < Wolf
       include ManLike
     end
 
-That might seem all fine and dandy, albeit very long-winded, but in a real world scenario the original classes are not necessarily under our control, leading us to the only, and unenviable, option of re-implementation.
+Well there you go, a bit long winded perhaps, but it does the deed. But, hang on. It appears things are a bit worse off than we might have suspected. We thought by using Wolf as the superclass we were saying a warewolf is essentially a wolf, but with some man like qualities. Surely that is what it must mean for a Warewolf to be a subclass of a Wolf. Unfortunately we would be wrong. When we ask a warewolf to `give_chase`, we discover it is doing it in quite the mainly way, not the wolfly way.
 
-But perhaps we change out mind and decide our warewolves are more human than wolf.
+    warewolf = Warewolf.new
+    warewold.give_chase  #=> "After it!"
 
-But wait it's a bit worse than that. We thought by using Wolf as the superclass we were saying a warewolf is more a worl than a man. But we would be wrong.
+Oh dear, that's not good. The difference lies in the order of lookup. If two methods conflict, guess which one takes precedence? Would you be suprised to know that is not the superclass, but the rather the mixin?
 
-The difference lies in the order of method inheritance chain. If two method conflicts, guess which one takes precedence? Would you be suprised to know that is not the superclass, but the rather the mixin?
+Well, it doesn't make a great deal of sense, but clearly we have no choice, we must refactor again.
 
-This severely limits the utility of Ruby inheritance model and contributes in no small part as to why we see so little *semantic* subclassing in Ruby programs (as opposed to the simplistic base-class designs we frequently see).
+    module WolfLike
+      def howl
+        puts "Awoooooooo"
+      end
+      def give_chase
+        puts "Woosh!"
+      end
+    end
 
-...
+    class Wolf
+      include WolfLike
+    end
 
-But it is arbitrary. Consider this little Halloween trick:
+    class Warewolf < Man
+      include WolfLike
+    end
+
+Well, there we are. Not our ideal conception of things, clearly, but it <i>does what we need it to</i>. Of course, in the real world the original classes are not necessarily under our control, leading us to the only and unenviable option of re-implementing everything. What a waste.
+
+The fact the Ruby inheritance system in conjunction with it's mixin system produces a wonky order to method look-up; the fact that we can't *reuse* a class as a module when we might have need to do so; and the fact that we are left then only to do things in unseemly manners and duplicating lots of code too, well, to put it's all a bit frightful. But really, it not just our coding that become strained and more difficult --after all we are programmers, we "work around". No. What really is a shame is that it severely limits the utility of Ruby's inheritance model and contributes in no small part as to why we see so little *semantic* subclassing in Ruby programs, as opposed to the simplistic base-class designs that we frequently see.
+
+But it is arbitrary.
+
+Consider this little Halloween trick:
 
   class Module
     def self.new(*a,&b)
@@ -70,3 +93,5 @@ The distinction between a module and a class it Ruby is purely a superficial one
 Removing the distinction of class vs module has nothing to do with multiple inheritance. Classes still only have a single superclass. Rather it is the principle of ... that is being violated. There is no need for a module to know it's a module or class it know it's a class. Both are merely OOP-type encapsulations. What matters is how they are used.
 
 There is also a wonderful side benefit from this removal. Load order would no longer matter when two different scripts attempt to utilize the same namespace. 
+
+Now I can all but guarantee that at some point someone, who very likely hasn't read this entire post, is going to say "use delegation". Yes, yes. I am a big fan of delegation myself. But that is not what this article is about. It is about the utilization of Ruby's inheritance and mixin system. If delegation were always the answer then we might as flush the whole inheritance and mixin things down the drain and use delegation for it all. But that's a different debate. The question here is, if we are going to have inheritance and mixins, then what's best for making good use of them.
