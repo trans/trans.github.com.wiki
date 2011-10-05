@@ -39,8 +39,9 @@ Welcome to the 7ranscode Wiki!
 
 ## Drafts
 
-* [[DRAFT 2011 09 07 Kill the Proxy]]
-* [[DRAFT 2011 09 06 Adopting Common Core Extensions]]
+* [[DRAFT 2011 09 07 Instance Variables as Syntax Sugar]]
+* [[DRAFT 2011 09 07 Kill the Proxy and Save Toplevel]]
+* [[DRAFT 2011 09 06 Give Me Your Common Core Extensions]]
 * [[DRAFT 2011 09 05 On the Meaninglessness of Class vs Module]]
 * [[DRAFT 2011 08 19]]
 * [[DRAFT 2011 05 05 A New Programming Language]]
