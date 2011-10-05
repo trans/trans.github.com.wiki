@@ -39,6 +39,7 @@ Welcome to the 7ranscode Wiki!
 
 ## Drafts
 
+* [[DRAFT 2011 09 06 Adopting Common Core Extensions]]
 * [[DRAFT 2011 09 05 On the Meaninglessness of Class vs Module]]
 * [[DRAFT 2011 08 19]]
 * [[DRAFT 2011 05 05 A New Programming Language]]
