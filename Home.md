@@ -39,6 +39,7 @@ Welcome to the 7ranscode Wiki!
 
 ## Drafts
 
+* [[DRAFT 2011 09 08 Autoload Smells Like Denmark]]
 * [[DRAFT 2011 09 07 I Heart High-Order Functions]]
 * [[DRAFT 2011 09 07 Instance Variables as Syntax Sugar]]
 * [[DRAFT 2011 09 07 Kill the Proxy and Save Toplevel]]
