@@ -4,6 +4,7 @@
 
 In the spirit of the Halloween season, lets take a fun example, the Warewolf. Let us say we already have classes for Man and Wolf at our dispossal --some smart programmer already did the hard work for use and developed definitive representations:
 
+```ruby
     class Man
       def shoot_gun
         puts "Bang!"
@@ -21,14 +22,18 @@ In the spirit of the Halloween season, lets take a fun example, the Warewolf. Le
         puts "Woosh!"
       end
     end
+```
 
 Now what about a Warewolf? Half-man and half-wolf, what superclass do we use in its case? Most classes have clear superclass, but some, such as our warewolf, it is not so clear cut. Perhaps we decide that a warewolf in our universe is more like a wolf than a man, so:
 
+```ruby
     class Warewolf < Wolf
     end
+```
 
 But we are still left to add Man's qualites to our Warewolf. Ruby gives us easy way to do this given our original classes. So we are forced to refactor the former Man class into a module, like:
 
+```ruby
     module ManLike
       def shoot_gun
         puts "Bang!"
@@ -45,16 +50,20 @@ But we are still left to add Man's qualites to our Warewolf. Ruby gives us easy 
     class Warewolf < Wolf
       include ManLike
     end
+```
 
 Well there you go, a bit long winded perhaps, but it does the deed. But, hang on. It appears things are a bit worse off than we might have suspected. We thought by using Wolf as the superclass we were saying a warewolf is essentially a wolf, but with some man like qualities. Surely that is what it must mean for a Warewolf to be a subclass of a Wolf. Unfortunately we would be wrong. When we ask a warewolf to `give_chase`, we discover it is doing it in quite the mainly way, not the wolfly way.
 
+```ruby
     warewolf = Warewolf.new
     warewold.give_chase  #=> "After it!"
+```
 
 Oh dear, that's not good. The difference lies in the order of lookup. If two methods conflict, guess which one takes precedence? Would you be suprised to know that is not the superclass, but the rather the mixin?
 
 Well, it doesn't make a great deal of sense, but clearly we have no choice, we must refactor again.
 
+```ruby
     module WolfLike
       def howl
         puts "Awoooooooo"
@@ -71,6 +80,7 @@ Well, it doesn't make a great deal of sense, but clearly we have no choice, we m
     class Warewolf < Man
       include WolfLike
     end
+```
 
 Well, there we are. Not our ideal conception of things, clearly, but it <i>does what we need it to</i>. Of course, in the real world the original classes are not necessarily under our control, leading us to the only and unenviable option of re-implementing everything. What a waste.
 
@@ -80,6 +90,7 @@ But it is arbitrary.
 
 Consider this little Halloween trick:
 
+```ruby
   class Module
     def self.new(*a,&b)
       c = Class.new
@@ -87,6 +98,7 @@ Consider this little Halloween trick:
       c.new(*a,&b)
     end
   end
+```
 
 The distinction between a module and a class it Ruby is purely a superficial one that has been hard coded into the language for no utilitarian reason. It is there only as an artifact of the original conceptualization.
 
