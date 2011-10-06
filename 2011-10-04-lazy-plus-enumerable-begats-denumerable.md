@@ -1,4 +1,4 @@
-# Do You Know Denumerable?
+# Lazy + Enumerable -> Denumerable
 
 All Rubyists know and love Enumerable. It's the really the showcase of Ruby's mixin system. Some Rubyists also know and appreciate [lazy.rb](http://moonbase.rydia.net/software/lazy.rb/) MenTaLguY's excellent lazy evaluation library. But did you know there is library that essentially cross-breeds the ideas of both? It's called Denumerable(http://github.com/rubyworks/facets/blob/master/lib/core/facets/denumerable.rb) and is included in Ruby Facets (`require 'facets/denumerable'`).
 
