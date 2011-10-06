@@ -59,13 +59,13 @@ Of course, the exact notation is not important. The point is that it's just a sp
 
 I think this would be a very cool feature. One of those things that would set Ruby even further apart from other languages.
 
-UPDATE: Turns out that Python handles higher-order functions in a pretty cool way:
+**UPDATE**: Turns out that Python handles higher-order functions in a pretty cool way:
 
 ```python
     def f(n):
         def g(x):
             return x + n
-	return g
+        return g
 ```
 
 Ruby doesn't have first-class methods, so emulating Python's behavior would require a slightly different approach, probably something like:
