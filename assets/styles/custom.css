@@ -13,9 +13,10 @@ header{ color: #222; height: 60px; margin: 0; padding: 30px 0; font-family: cour
 header h1 { margin-top: 20px; color: #222; text-shadow: 0px 0px 5px #555; }
 header h2 { color: #cccccc; text-shadow: 0px 0px 5px black; padding: 5px 0 20px 15px; }
 
-nav{ padding: 1em; background: #000; opacity: 0.8; border: none; }
-nav ul li a{ color: #eee; }
-nav ul li a:hover{ color: #59c; }
+nav{ padding: 0; background: #000; opacity: 0.8; border: none; }
+nav ul { list-style-type: none; }
+nav ul li { color: #eee; float: left; width: 50px; }
+nav ul li:hover{ color: #59c; background: orange; }
 
 #content{ color: #222; padding: 10px; width: 550px; margin: 0; background: #fff; }
 #content h1 { color: #222; }

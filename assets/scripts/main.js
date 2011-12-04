@@ -1,7 +1,7 @@
 
 function show(btn, id){
-  $('nav button').removeClass('active');
-  $(btn).addClass('active');
+  $('nav button').removeClass('tabOn');
+  $(btn).addClass('tabOn');
   $('.tab').hide();
   $(id).fadeIn();
 };
