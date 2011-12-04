@@ -15,7 +15,7 @@ header h2 { color: #cccccc; text-shadow: 0px 0px 5px black; padding: 5px 0 20px 
 
 #nav{ padding: 0; background: #000; opacity: 0.8; border: none; }
 #nav ul { list-style-type: none; margin: 0; padding: 0; }
-#nav ul li { color: #eee; float: left; width: 50px; }
+#nav ul li { color: #eee; float: left; width: 65px; height: 50px; text-align: center; }
 #nav ul li:hover{ color: #59c; background: orange; }
 
 #content{ color: #222; padding: 10px; width: 550px; margin: 0; background: #fff; }
@@ -23,7 +23,7 @@ header h2 { color: #cccccc; text-shadow: 0px 0px 5px black; padding: 5px 0 20px 
 #content h2 { color: #222; }
 #content p { color: #222; }
 
-#sidebar{margin-bottom: 20px; padding: 10px; background: #fff; border: 1px solid #ccc; min-height: 100px; box-shadow: 5px 5px 10px #ccc; }
+#sidebar{margin-bottom: 20px; padding: 10px; background: #fff; border: 1px solid #ccc; min-height: 100px; box-shadow: 5px 5px 10px #ccc; clear: both; }
 #sidebar h1,h2 { font-family: times; }
 #sidebar h2 { font-size: 2em; margin: 10px 0 10px 0; }
 
