@@ -8,7 +8,7 @@
     <link rel="stylesheet" href="/smeagol/main.css" type="text/css"/> 
     <link rel="stylesheet" href="/smeagol/pygment.css" type="text/css"/>
 
-    <link rel="stylesheet" href="/assets/styles/custom.css" type="text/css"/> 
+    <link rel="stylesheet" href="/assets/styles/custom.css?reload=true" type="text/css"/> 
 
     <!--[if lt IE 9]>
     <script src="/smeagol/html5.js"></script>
@@ -16,13 +16,13 @@
 
     <script src="http://code.jquery.com/jquery-1.7.1.min.js"></script>
 
+    <script src="/assets/scripts/main.js"></script>
+
     <script>
       $(document).ready(function(){
         show('#ad');
       });
     </script>
-
-    <script src="/assets/scripts/main.js"></script>
 
 	{{#tracking_id}}
     <script type="text/javascript">
@@ -47,13 +47,13 @@
 			<h1>{{wiki_title}}</h1>
 		</header>
 
-		<nav>
-      <button onMouseOver="show(this, '#am');">I AM</button>
-      <button onMouseOver="show(this, '#make');">I MAKE</button>
-      <button onMouseOver="show(this, '#ad');">I AD</button>
-      <button onMouseOver="show(this, '#use');">I USE</button>
-      <button onMouseOver="show(this, '#read');">I READ</button>
-		</nav>
+		<div id="nav">
+      <li onMouseOver="show(this, '#am');">I AM</li>
+      <li onMouseOver="show(this, '#make');">I MAKE</li>
+      <li onMouseOver="show(this, '#ad');">I AD</li>
+      <li onMouseOver="show(this, '#use');">I USE</li>
+      <li onMouseOver="show(this, '#read');">I READ</li>
+		</div>
 
     <div id="sidebar">
       <div id="am" class="tab">
