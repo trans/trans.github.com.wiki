@@ -1,6 +1,6 @@
 
 function show(li, id){
-  $('nav li').removeClass('tabOn');
+  $('#nav ul li').removeClass('tabOn');
   $(li).addClass('tabOn');
   $('.tab').hide();
   $(id).fadeIn();
