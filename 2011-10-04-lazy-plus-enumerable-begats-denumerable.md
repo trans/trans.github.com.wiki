@@ -1,6 +1,6 @@
 # Lazy + Enumerable = Denumerable
 
-All Rubyists know and love Enumerable. It's the really the showcase of Ruby's mixin system. Some Rubyists also know and appreciate [lazy.rb](http://moonbase.rydia.net/software/lazy.rb/) MenTaLguY's excellent lazy evaluation library. But did you know there is library that essentially cross-breeds the ideas of both? It's called Denumerable(http://github.com/rubyworks/facets/blob/master/lib/core/facets/denumerable.rb) and is included in Ruby Facets (`require 'facets/denumerable'`).
+All Rubyists know and love Enumerable. It's the really the showcase of Ruby's mixin system. Some Rubyists also know and appreciate [lazy.rb](http://moonbase.rydia.net/software/lazy.rb/) MenTaLguY's excellent lazy evaluation library. But did you know there is library that essentially cross-breeds the ideas of both? It's called [Denumerable](http://github.com/rubyworks/facets/blob/master/lib/core/facets/denumerable.rb) and is included in Ruby Facets (`require 'facets/denumerable'`).
 
 According to Webster's The term `denumerable` is just a synonym for `enumerable`. In Ruby parlance, it takes a more useful distinction of "deferred enumerable". In other words Denumerable defers actual calculations of a chain of enumerable method calls until the results are actually needed. That's where the "laziness" comes in. By deferring calculation Ruby is able to optimize the algorithm, in many cases greatly improving performance. It's even possible to enumerate infinite ranges if the end result itself is finite.
 
