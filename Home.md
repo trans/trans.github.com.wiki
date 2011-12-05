@@ -1,4 +1,4 @@
-Welcome to the 7ranscode Wiki!
+7rans has been coding Ruby since 2002. Now he shares with you. Kazaam!
 
 ## 2011
 
