@@ -9,7 +9,7 @@ body{
 
 #container{
   margin: 0 auto; padding 0; width: 780px; background: #111; opacity: 0.9;
-  border: 1px solid #222; box-shadow: 0px 0px 5px 10px #111; color: #eee;
+  border: 1px solid #222; box-shadow: 0px 0px 20px 20px #111; color: #eee;
 }
 
 #header{
@@ -28,7 +28,7 @@ body{
 
 #ad { padding: 25px 0; clear: both; }
 
-#content{ color: #eee; padding: 10px 20px; margin: 0; background: #111; }
+#content{ color: #eee; padding: 10px 20px; margin: 0; background: #000; }
 #content h1 { color: #eee; }
 #content h2 { color: #eee; }
 #content p { color: #eee; }
