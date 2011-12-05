@@ -3,7 +3,7 @@ html {
 }
 
 body{
-  color: #eee; background: url(/assets/images/bg_amiga.jpg) -365px 0px;
+  color: #eee; background: #fff;
   padding: 0; margin: 0; 
 }
 
@@ -32,10 +32,10 @@ img {
 
 #ad { padding: 25px 0; clear: both; }
 
-#content{ color: #eee; padding: 10px 20px; margin: 0; background: #000; }
+#content{ color: #111; padding: 10px 20px; margin: 0; background: #fff; }
 #content h1 { color: #eee; }
 #content h2 { color: #eee; }
-#content p { color: #eee; }
+#content p { color: #eee; text-shadow: 0 0 1px #ccc; font-family: serif; }
 
 #footer{
   color:#222; margin-top:20px; padding:20px; border:none; background:#fff; min-height: 300px; 
