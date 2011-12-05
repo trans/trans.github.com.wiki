@@ -30,9 +30,9 @@ img {
 #ad { padding: 25px 0; clear: both; }
 
 #content{ color: #111; padding: 10px 20px; margin: 0; background: #fff; }
-#content h1 { color: #eee; }
-#content h2 { color: #eee; }
-#content p { color: #eee; text-shadow: 0 0 1px #ccc; font-family: serif; }
+#content h1 { color: #111; }
+#content h2 { color: #111; }
+#content p { color: #111; text-shadow: 0 0 1px #ccc; font-family: serif; }
 
 #footer{
   color:#222; margin-top:20px; padding:20px; border:none; background:#fff; min-height: 300px; 
