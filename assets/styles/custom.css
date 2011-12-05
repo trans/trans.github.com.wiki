@@ -17,7 +17,7 @@ body{
 #header h1 { margin-top: 20px; color: #111; text-shadow: 0px 0px 10px #aaa; }
 #header h2 { color: #ccc; text-shadow: 0px 0px 5px black; padding: 5px 0 20px 15px; }
 
-#nav{ padding: 0; color: #555; border-bottom: 0px solid #555; height: 100px; background: #fff; }
+#nav{ padding: 0; color: #555; border-bottom: 0px solid #555; height: 50px; background: #fff; }
 #nav ul { list-style-type: none; margin: 0; padding: 0; }
 #nav ul li { float: left; width: 50px; height: 32px; padding: 18px 15px 0 15px; text-align: center; font-weight: bold; }
 #nav ul li:hover{ color: #222; }
@@ -37,3 +37,8 @@ body{
 #footer .tiger {
   height: 300px;
 }
+
+.path {
+  color: #caf;
+}
+
