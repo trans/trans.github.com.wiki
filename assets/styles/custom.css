@@ -14,10 +14,9 @@ body{
 
 #header{
   height: 60px; margin: 0; padding: 30px 0; font-family: monospace, courier; font-size: 36px; 
-  border: 1px solid #ccc;
   background: url(/assets/images/bg.jpg);
 }
-#header h1 { margin-top: 20px; color: #fff; text-shadow: 0px 0px 8px #888; text-align: center; }
+#header h1 { margin-top: 20px; color: #fff; text-shadow: 0px 0px 10px #aaa; text-align: center; }
 #header h2 { color: #ccc; text-shadow: 0px 0px 5px black; padding: 5px 0 20px 15px; }
 
 #nav{ padding: 0; color: #555; border-bottom: 1px solid #ccc; height: 50px; }
