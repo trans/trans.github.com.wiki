@@ -14,7 +14,7 @@ body{
 
 #header{
   height: 60px; margin: 0; padding: 30px 0; font-family: monospace, courier; font-size: 36px; 
-  box-shadow: 0px 5px 15px #ccc; border: 1px solid #ccc;
+  border: 1px solid #ccc;
   background: url(/assets/images/bg.jpg);
 }
 #header h1 { margin-top: 20px; color: #fff; text-shadow: 0px 0px 8px #888; text-align: center; }
