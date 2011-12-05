@@ -1,8 +1,9 @@
-Welcome to the 7ranscode Wiki!
+7rans has been coding Ruby since 2002. Now he shares with you. Kazaam!
 
 ## 2011
 
-* [[2011 10 04 Do You Know Denumerable]]
+* [[2011 09 07 Ruby Heart Higher-Order Functions]]
+* [[2011 10 04 Lazy Plus Enumerable Begats Denumerable]]
 * [[2011 10 02 Indentured Stringitude]]
 * [[2011 09 10 Is it an Attribute]]
 * [[2011 07 09 We Don't Need No Stinking Modules]]
@@ -40,7 +41,6 @@ Welcome to the 7ranscode Wiki!
 ## Drafts
 
 * [[DRAFT 2011 09 08 Autoload Smells Like Denmark]]
-* [[DRAFT 2011 09 07 I Heart High-Order Functions]]
 * [[DRAFT 2011 09 07 Instance Variables as Syntax Sugar]]
 * [[DRAFT 2011 09 07 Kill the Proxy and Save Toplevel]]
 * [[DRAFT 2011 09 06 Give Me Your Common Core Extensions]]
