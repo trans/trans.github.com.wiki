@@ -14,12 +14,16 @@
     <script src="/smeagol/html5.js"></script>
     <![endif]-->
 
-    <script src="http://code.jquery.com/jquery-1.7.1.min.js"></script>
+    <script type="text/javascript" src="http://code.jquery.com/jquery-1.7.1.min.js"></script>
+
+    <script type="text/javascript" src="/assets/sceitps/jquery.easing.js"></script>
+    <script type="text/javascript" src="/assets/scripts/jquery.social.share.1.2.min.js"></script>
 
     <script src="/assets/scripts/main.js"></script>
 
     <script>
       $(document).ready(function(){
+        $('#social-share').dcSocialShare();
       });
     </script>
 
@@ -90,5 +94,7 @@
 		</div>
 
   </div>
+
+  <div id="social-share"></div>
 </body>
 </html>
