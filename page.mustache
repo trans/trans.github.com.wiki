@@ -63,30 +63,8 @@
 		<article>
     	<div id="content">
         {{#not_home?}}
-        <b class="path">&gt; {{page_title}}</b>
+          <b class="path">&gt; {{page_title}}</b>
         {{/not_home?}}
-        {{{content}}}
-      </div>
-    </article>
-
-    {{#not_home?}}
-    <div id="comments">
-      <!-- Commment vis Disqus -->
-      <div id="disqus_thread"></div>
-      <script type="text/javascript">
-        /**
-         * var disqus_identifier; [Optional but recommended: Define a unique identifier (e.g. post id or slug) for this thread] 
-         */
-        (function() {
-         var dsq = document.createElement('script'); dsq.type = 'text/javascript'; dsq.async = true;
-         dsq.src = 'http://transcode.disqus.com/embed.js';
-         (document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(dsq);
-        })();
-      </script>
-      <noscript>Please enable JavaScript to view the <a href="http://disqus.com/?ref_noscript=transcode">comments powered by Disqus.</a></noscript>
-      <a href="http://disqus.com" class="dsq-brlink">blog comments powered by <span class="logo-disqus">Disqus</span></a>
-    </div>
-    {{/not_home?}}
 
 {{#not_home?}}
 <!-- Start Shareaholic Sexybookmark HTML-->
@@ -111,6 +89,28 @@ var s = document.getElementsByTagName("script")[0]; s.parentNode.insertBefore(sb
 <!-- End Shareaholic Sexybookmark script -->
 {{/not_home?}}
 
+        {{{content}}}
+      </div>
+    </article>
+
+    {{#not_home?}}
+    <div id="comments">
+      <!-- Commment vis Disqus -->
+      <div id="disqus_thread"></div>
+      <script type="text/javascript">
+        /**
+         * var disqus_identifier; [Optional but recommended: Define a unique identifier (e.g. post id or slug) for this thread] 
+         */
+        (function() {
+         var dsq = document.createElement('script'); dsq.type = 'text/javascript'; dsq.async = true;
+         dsq.src = 'http://transcode.disqus.com/embed.js';
+         (document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(dsq);
+        })();
+      </script>
+      <noscript>Please enable JavaScript to view the <a href="http://disqus.com/?ref_noscript=transcode">comments powered by Disqus.</a></noscript>
+      <a href="http://disqus.com" class="dsq-brlink">blog comments powered by <span class="logo-disqus">Disqus</span></a>
+    </div>
+    {{/not_home?}}
 
 		<div id="footer">
       <div class="tiger">
