@@ -18,7 +18,7 @@ This one caught me off guard.
           from :0
 ```
 
-Why isn't the included #x coming along for the ride in the self extension of Q? This kind of dyanmicism is vital when dynamically loading behaviors. And so I suspect it must do with the dread Dynamic Module Inclusion Problem? And it would appear that I am right:
+Why isn't the included #x coming along for the ride in the self extension of Q? This kind of dyanmicism is vital when dynamically loading behaviors. And so I suspect it must do with the dread [Dynamic Module Inclusion Problem](http://groups.google.com/group/comp.lang.ruby/msg/70509b289f0ea999)? And it would appear that I am right:
 
 ```
   orb(main):012:0> module M
