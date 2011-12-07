@@ -2,9 +2,7 @@
 
 I have a module that depends on define_method and ancestors. It works great when I include it in other modules or classes. But if I try including it into the toplevel it fails miserably.
 
-```
-  NameError: undefined local variable or method `define_method' for main:Object
-```
+    NameError: undefined local variable or method `define_method' for main:Object
 
 That seems fairly peculiar when you consider that defining methods at toplevel is perfectly acceptable. One must then wonder, what is this toplevel thing anyway?
 
