@@ -38,9 +38,21 @@
 * [[2008 09 28 If and OOPy If]]
 * [[2008 09 12 Taskable]]
 
+## 2007
+
+* [[2007 05 02 The Library Poll]]
+* [[2007 03 12 Package Management is a Red Haring]]
+
 ## 2006
 
-* [2006-08-21 Main Campaign "Out of Object Now!"[2006-08-21-main-campaign-out-of-object-now]]
+* [[2006 12 03 Negative Arrays]]
+* [[2006 11 11 We all live in a Yellow Submarine]]
+* [[2006 11 10 Separation of Church and State]]
+* [[2006 10 21 Frustration with OOP]]
+* [[2006 10 02 I See You]]
+* [[2006 09 21 I No Longer Believe In Methods]]
+* [[2006 08 26 The Persnickety Order of Self Serving Modules]]
+* [[2006 08 21 Main Campaign Out Of Object Now]]
 * [[2006 08 18 Vote Kernel for Toplevel Object]]
 * [[2006 08 17 Main is a DRY Pain]]
 * [[2006 07 23 Taming the File System Zoo]]
