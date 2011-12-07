@@ -6,7 +6,7 @@
 * [[2011 10 04 Lazy Plus Enumerable Begats Denumerable]]
 * [[2011 10 02 Indentured Stringitude]]
 * [[2011 09 10 Is it an Attribute]]
-* [[2011 07 09 We Don't Need No Stinking Modules]]
+* [[2011 07 09 We Dont Need No Stinking Modules]]
 
 ## 2010
 
@@ -37,6 +37,10 @@
 * [[2008 10 06 This Old Hash]]
 * [[2008 09 28 If and OOPy If]]
 * [[2008 09 12 Taskable]]
+
+## 2006
+
+* [[2006 07 22 From Singleton to Legion]]
 
 ## Drafts
 
