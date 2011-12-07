@@ -46,7 +46,7 @@ Which means the sure solution for my problem...
   module Kernel
     include MyModule
   end
-```  
+```
 
 Can you guess?
 
