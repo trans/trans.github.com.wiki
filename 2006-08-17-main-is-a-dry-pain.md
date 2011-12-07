@@ -9,7 +9,7 @@ I have a module that depends on define_method and ancestors. It works great when
 That seems fairly peculiar when you consider that defining methods at toplevel is perfectly acceptable. One must then wonder, what is this toplevel thing anyway?
 
 ```ruby
-  self  #=> main
+  self    #=> main
 ```
 
 Okay, it calls itself "main". Great. But that doesn't really tell us anything. Let's check it's class:
