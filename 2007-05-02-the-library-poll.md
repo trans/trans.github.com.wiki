@@ -1,4 +1,4 @@
-# Library Poll
+# The Library Poll
 
 I've been thinking far too long about how best to organize and distribute programming libraries. Having a hard time coming to any firm conclusions, I've decided to try an inductive approach --via a poll. If you have a moment, I'd really appreciate your thoughtful answers to the following questions. Thanks!
 
