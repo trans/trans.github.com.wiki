@@ -40,6 +40,10 @@
 
 ## 2006
 
+* [2006-08-21 Main Campaign "Out of Object Now!"][2006-08-21-main-campaign-out-of-object-now]
+* [[2006 08 18 Vote Kernel for Toplevel Object]]
+* [[2006 08 17 Main is a DRY Pain]]
+* [[2006 07 23 Taming the File System Zoo]]
 * [[2006 07 22 From Singleton to Legion]]
 
 ## Drafts
