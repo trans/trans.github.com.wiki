@@ -37,7 +37,7 @@ Notice include has been defined here specifically for main. So something special
   end
 
   Q.new.q
-  #=> NameError: undefined local variable or method `s' for #<Q:0xb7ce9a3c>
+  #=> NameError: undefined local variable or method 's' for #<Q:0xb7ce9a3c>
 ```
 
 Which means the sure solution for my problem...
