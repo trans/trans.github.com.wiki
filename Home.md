@@ -41,7 +41,7 @@
 ## 2007
 
 * [[2007 05 02 The Library Poll]]
-* [[2007 03 12 Package Management is a Red Haring]]
+* [[2007 03 12 Package Management is a Red Herring]]
 
 ## 2006
 
