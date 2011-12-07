@@ -16,14 +16,14 @@ Okay, it calls itself "main". Great. But that doesn't really tell us anything. L
   self.class  #=> Object
 ```
 
-Ah. So it's an instance of Object. An instance of Object!? How is that possible? A normal instance of Object and main can't be exactly the same. Indeed, they are not.
+Ah. So it's an instance of Object. An instance of Object! How is that possible? A normal instance of Object and main can't be exactly the same. Indeed, they are not.
 
 ```ruby
   (public_methods - Object.public_instance_methods).sort
   #=> ["include", "private", "public"]
   singleton_methods
   #=> ["include", "private", "public", "to_s"]
-```  
+```
 
 Notice include has been defined here specifically for main. So something special's going on when you include a module into the toplevel. Hmm... What about methods defined at the toplevel? If main is an instance of Object then are they singleton methods? Well, no. Turns out they get "magically" defined as private methods of the Object class itself, and main's singleton class space is actually something else entirely.
 
@@ -37,8 +37,8 @@ Notice include has been defined here specifically for main. So something special
   end
 
   Q.new.q
-  => NameError: undefined local variable or method `s' for #<Q:0xb7ce9a3c>
-```  
+  #=> NameError: undefined local variable or method `s' for #<Q:0xb7ce9a3c>
+```
 
 Which means the sure solution for my problem...
 
@@ -60,16 +60,16 @@ Can you guess?
   end
 
   m
-  => NameError: undefined local variable or method `m' for main:Object
+  #=> NameError: undefined local variable or method `m' for main:Object
 
   class Q
     def q; m; end
   end
 
   Q.new.q
-  => NameError: undefined local variable or method `m' for #<Q:0xb7cbb324>
-```  
+  #=> NameError: undefined local variable or method `m' for #<Q:0xb7cbb324>
+```
 
 Lands me squre in the face of the Module Inclusion Problem.
 
-All this leads me to two points. First, I'm stuck! There seems to be no solution to my problem other than rewritting a second version of my module specifically for the toplevel. Talk about lack of DRY! And 2) Why in the world isn't main a self extended module?
+All this leads me to two points. First, I'm stuck! There seems to be no solution to my problem other than rewriting a second version of my module specifically for the toplevel. Talk about lack of DRY! And 2) Why in the world isn't main a self extended module?
