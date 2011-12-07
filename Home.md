@@ -48,7 +48,7 @@
 * [[2006 12 03 Negative Arrays]]
 * [[2006 11 11 We all live in a Yellow Submarine]]
 * [[2006 11 10 Separation of Church and State]]
-* [[2006 10 21 Frustration with OOP]]
+* [[2006 10 21 Frustration with Object-Orientation]]
 * [[2006 10 02 I See You]]
 * [[2006 09 21 I No Longer Believe In Methods]]
 * [[2006 08 26 The Persnickety Order of Self Serving Modules]]
