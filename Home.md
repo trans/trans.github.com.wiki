@@ -1,5 +1,9 @@
 7rans has been coding Ruby since 2002. Now he shares with you. Kazaam!
 
+## 2012
+
+* [[2012 01 19 Ruby Unexceptional Exception Constructor]]
+
 ## 2011
 
 * [[2011 09 07 Ruby Heart Higher-Order Functions]]
