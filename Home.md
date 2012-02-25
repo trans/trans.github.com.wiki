@@ -2,6 +2,7 @@
 
 ## 2012
 
+* [[2012 02 25 Setting Priorities Trumps Warnings]]
 * [[DRAFT 2012 01 19 Rubys Unexceptional Exception Constructor]]
 
 ## 2011
