@@ -1,3 +1,5 @@
+# Setting Priorities Trumps Warnings
+
 Today I had to consider how best to handle omission exceptions in the context of test frameworks, and their use case to mark *pending tests*. In the course of doing so, I realized there are at least two reasonable levels of omission, those there are "ASAP" and those that are "NSM" (Not So Much). Where as other frameworks used their own specially defined classes for these, e.g `Pending` and `Omission`, my approach is to re-utilize Ruby's own `NotImplementedError`. But then I had to consider how to differentiate between these priorities.
 
 And that's when the more general notion occurred to me of **Exception Priorities**.
