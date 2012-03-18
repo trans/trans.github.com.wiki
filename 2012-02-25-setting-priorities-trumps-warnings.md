@@ -6,11 +6,15 @@ And that's when the more general notion occurred to me of **Exception Priorities
 
 Consider that instead of raising a warning:
 
+```ruby
     warn "Don't do it, mate!"
+```
 
 We could use the the Exception system, setting a low "warning" level priority.
 
+```ruby
     raise "Don't do it, mate!", -1
+```
 
 All things being nominal, Ruby would see the priority of this exception is below 0, output the message to `$stderr` if `$VERBOSE=true` and then continue on. Hence it is a warning!
 
@@ -20,17 +24,21 @@ Now, if that was all there was to it, then there would be little reason to adopt
 
 With regards to warning messages, we could use the `$VERBOSE` setting to refine the level of warning we want to be notified about. 
 
+```ruby
     $VERBOSE = -1
     raise "More Serious Warning!", -1
     raise "Less Serious Warning!", -2
+```
 
 In this case we would never see the `-2` level warning b/c we've indicated we don't want to see those by setting $VERBOSE to higher specific level.
 
 Interestingly enough, we can do the same for actually raising errors! Let's call the setting `$PRIORITY` for the sake of discussion.
 
-    $PRORITY = -1
+```ruby
+    $PRIORITY = -1
     raise "More Serious Warning!", -1
     raise "Less Serious Warning!", -2
+```
 
 Where as before, the "More Serious Warning" would just have printed a warning message to `$stderr`, in this case the Exception will actually be raised, b/c we have lowered the threshold at which exceptions are to be raised.
 
