@@ -32,9 +32,9 @@ Hidden dot-files have their place, but they are best reserved for files that the
 
 Crapfiles are not a horrible choice, though they do tend to clutter up project's root directory if too may are used. Better sorting by file listings would help this, but not completely nullify it.
 
-Task files are probably the best approach overall, and are especially suited to tools that can have multiple configurations or configuration profiles. But even if a project does not support multiple configurations, using a single standard task file name will help keep project directories nice and neat.
+Task files are probably the best approach overall, and are especially suited to tools that can have multiple configurations or configuration profiles. But even if a project does not support multiple configurations, using a single ordinary file in the task directory will help keep project directories nice and neat.
 
-Ordinary files, while seemingly the least problematic, also have nothing that makes them special, which probably accounts for why they are so rarely used.
+Ordinary files, while seemingly the least problematic, also have nothing that makes them special, which probably accounts for why they are so rarely used. On one hand their is motivation to say, "forget all the rest, use ordinary files". And yet on the very opposite hand there is a motivation toward saying, "just forget about using ordinary files at all".
 
 
 ## Is there a Better Way?
@@ -45,7 +45,7 @@ One of the disadvantages of all of these approaches is that they make it difficu
 
 And obviously the overarching problem here is simply the fact that so many conventions exist. With such a variety of naming conventions, it exacerbates the issue of cluttered project directories multiple times over.
 
-In an effort to create a comprehensive solution, the [Confection](http://github.com/rubyworks/confection) project has been created. Confection designate a single file `Config.rb`, in which all tool configurations can be defined. An typical example entry in this file is for test configuration, for example to configure the `qed` test tool we might designate:
+In an effort to create a comprehensive solution, the [Confection](http://github.com/rubyworks/confection) project has been created. Confection designate a single file, `Confile.rb`, in which all tool configurations can be defined. A typical entry in this file is for test configuration, for example to configure the `qed` test tool we might designate:
 
 ```ruby
   profile :coverage do
