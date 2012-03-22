@@ -74,6 +74,7 @@ Confection allows configurations to be groups into profiles. Tool developers can
 
 Normally configurations are Ruby scripts, but Confection also allow plain text configurations (which can even be co-opted for YAML configuration if desired). For example, if YARD were to support Confection we might have:
 
+```ruby
   config :yardopts, %{
     --title "My App"
     --private
@@ -81,6 +82,7 @@ Normally configurations are Ruby scripts, but Confection also allow plain text c
     -
     [A-Z]*.*
   }
+```
 
 The major advantage of using a single configuration file is the ability for variant configurations to share
 settings via local variables.
@@ -88,9 +90,11 @@ settings via local variables.
 Another advantage is to import configurations from other projects. For example, the QED project
 provides the basic SimpleCov configuration which can be easily reused.
 
+```ruby
   profile :coverage do
     config :qed, :from=>qed, :from_profile=>:simplecov
   end
+```
 
 Confection is still very much a work in progress. The exact API is still being hammered out, even the definitive name for the `Confile` is still up for debate. The the overarching design is in place and numerous advantages over the scattered approaches of the past.
 
