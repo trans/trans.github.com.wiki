@@ -25,7 +25,7 @@ Take this example. It's the last bit of jqeury-tmpl I need to convert to Handleb
     {{/each}}
   {{/each}}
 {{/if}}
-```html
+```
 
 How does one translate this to Handlbars.js? It isn't a straight forward process. Handlebars doesn't allow the embedded assignments. So right off we see that `scope` and `sight` must be extracted. Secondly, the fact that some of the template is only shown if the combination of `scope` and `sight` has any entries, means this can't be rendered via a single Handlebars block helper. It has to be broken up so we can use a helper to render only if there are entries for each combination. But then it becomes difficult, if not impossible, to loop over `scope` and `sight` to keep our code DRY. Instead we end up with something like:
 
@@ -45,7 +45,7 @@ How does one translate this to Handlbars.js? It isn't a straight forward process
   ... and so on for each combination of scope and sight ...
 
 {{/methods_categorized}}
-```html
+```
 
 Thanks goodness there are only six combinations!
 
