@@ -1,4 +1,4 @@
-# The Proper Construction of a Class
+# The Proper Construction of a Class [DRAFT]
 
 A general principle of good programming is SOC, Separation of Concerns. SOC
 is a general rule that helps us break code up into logical groups around a single concern.
