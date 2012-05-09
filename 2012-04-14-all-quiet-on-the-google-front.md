@@ -8,3 +8,4 @@ When I finish this article I will hang-up the phone and proceed to deprecate a n
 
 So, I plan to find a new home for my other non-mirrored lists as well. And sometime after that I will begin to look into new email options. I am hopeful, by the end of the year I will be Google free --for the first time since I first "googled" the Internet way back in 1999. Speaking of time. I've now been on hold for two-hours. I think it's time the throw in the old towel. I have a lot of "Googleblechs!" to clean up.
 
+[UPDATE] A few days after I wrote this, Google _mysteriously_ fixed the issue, and now all mailing-lists are back online. I graciously concede that they have saved themselves from my abandonment for the fact that there are no comparable alternatives.
