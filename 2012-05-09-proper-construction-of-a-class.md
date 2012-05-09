@@ -1,0 +1,19 @@
+# The Proper Construction of a Class
+
+A general principle of good programming is SOC, Separation of Concerns. SOC
+is a general rule that helps us break code up into logical groups around a single concern.
+More often the principle is applied at a systems level via separate packages, tools, libraries
+or components. But the principle is equally applicable to a class itself.
+
+Ruby's own Hash class provides a good example to demonstrate how this principle can be applied.
+When we consider the concerns of the Hash class we must think of the methods that make it a Hash.
+The most fundamental distinction between methods for any class is the fundamental methods versus
+the derivative methods. In other words, derivative methods depend on the fundamental methods, and
+have no direct contact to the under-lying state of the object except via the fundamental methods.
+This division not only gives us guidance on how to organize our classes, but also how to best
+write methods for our classes --by attempting to use the minimum number of necessary fundamental
+methods.
+
+For Ruby's Hash, the fundamental methods are `#fetch`, `#store`, `#key?`, `#delete`, `#each`, `#size` in addition to any necessary equality methods, such as `#==`. There are, of course, Ruby system methods also, such as `#hash` and `#inspect`, but we can take them for granted. All other methods, such as `#update` and `#` can be built from these methods.
+
+
