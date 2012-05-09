@@ -1,4 +1,5 @@
-# A "Do The Right Thing" Git Porcelain
+A "Do The Right Thing" Git Porcelain
+====================================
 
 Before making any changes to a program, a good developer will make an entry in an issue tracker and then create a separate branch in which to handle the issue. Only then making the necessary changes and finally merge the changes into to the master branch when they are ready. All before finally marking off the issue as complete.
 
