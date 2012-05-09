@@ -20,7 +20,7 @@
 ## 2010
 
 * [[2010 10 13 Ruby AOP Made Simple]]
-* [[2012 06 04 A Do The Right Thing Git Porcelain]]
+* [[2010 06 04 Do The Right Thing Git Porcelain]]
 * [[2010 06 02 XDG Next Generation]]
 * [[2010 05 19 A Second Look at Bundler]]
 * [[2010 05 15 Gem Crazy]]
