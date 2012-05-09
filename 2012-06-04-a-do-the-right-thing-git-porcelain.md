@@ -7,13 +7,17 @@ That's the ideal anyway. It is, unfortunately, too easy to not do these things b
 
 Lets say we had a bug to fix. We could simply invoke our DTRT command:
 
+```bash
   $ dtrt new
+```
 
 An editor (provided by `$EDITOR`) opens to allow the developer to describe the issue in detail. When saved and exited, it will automatically create a new branch with a name based on the description and check the branch out, ready to go.
 
 Now changes can be made. When complete (which means passing tests, right?) we simply tell DTRT again.
 
+```bash
   $ dtrt done
+```
 
 And it will merge the current topic branch into master using the issue description we originally gave it. All done. And, hey, we did the right thing!
 
