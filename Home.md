@@ -1,7 +1,8 @@
-7rans has been coding Ruby since 2002. Now he shares with you. Kazaam!
+7rans is self-taught coder who has been coding Ruby since 2002.
 
 ## 2012
 
+* [[2012 05 11 The Problem with Programming]]
 * [[2012 05 09 Proper Construction of a Class]]
 * [[2012 04 14 All Quiet on the Google Front]]
 * [[2012 04 13 Peanut Butter and Chocolate Handlebars]]
