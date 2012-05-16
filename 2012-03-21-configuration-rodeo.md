@@ -24,13 +24,13 @@ The advantage of the Crapfile is that it is visible and even prominent thanks to
 
 A third type of common configuration file you will find in Ruby projects is the `task/<foo>.<tool>` or `tasks/<foo>.<tool>` file. These files came about as a means of splitting Rakefiles up into topical and shareable units, and indeed this pattern is predominantly used by Rake files, e.g. `task/test.rake`. But sometimes you will see the pattern used for other tools such as a `task/test.watchr` file.
 
-The use of `task` or `tasks` directory as a conventional location for project configuration files is can be advantageous for many project tools. It makes it clear where to find them, the `task` directory itself is not hidden and does not clutter up a project's root directory and the design dictates the flexibility of allows multiple, and thus topical, configuration files. However, the issue of the file extension yet again effects these files due to the use the tool name as the extension. Also, there might be a slight downside if a project tool uses the configuration file as a project root marker. This is what Rake does with the Rakefile. While not a show-stopper --after all it can look for `task/*.<tool>`, it is not quite as ideal for the purpose.
+The use of `task` or `tasks` directory as a conventional location for project configuration files can be advantageous for many project tools. It makes it clear where to find them, the `task` directory itself is not hidden and does not clutter up a project's root directory and the design dictates the flexibility of allows multiple, and thus topical, configuration files. However, the issue of the file extension yet again effects these files due to the use the tool name as the extension. Also, there might be a slight downside if a project tool uses the configuration file as a project root marker. This is what Rake does with the Rakefile. While not a show-stopper --after all it can look for `task/*.<tool>`, it is not quite as ideal for the purpose.
 
 ### 4. Config Directory
 
 Rails came along an introduced a variety of conventions for Ruby-based web applications, but also with ramifications for Ruby project's in general. One of the conventions introduced is the use of a `config` directory to house configuration files relevant to the Rails project. Unlike files in the `task` directory, there is no special extension involved. Generally the whole name of the file is used to identify the purpose of the file. For example `config/database.yml` is used to configure access to the underlying database.
 
-At first glance, using `config` seems to have all the advantages of the `task` directory without the any of downsides associated with using special extensions. However, the convention hasn't caught on for non-Rails projects. The reason is unknown to me, but perhaps it as trivial as the the simple fact that the term `config` is six-characters long, whereas all conventional project directory names, that have managed to persist, are five or less and most often only three or four characters. It might seem a silly thing to get caught up on, but when a developer is looking at project file listings dozens of times a day or more, the fact the one entry should stick out excessively from the rest is what is commonly called an "eye-sore". And an "eye-sore" is plenty of reason to deter usage. It is interesting to wonder if Rails had chosen a shorter term, say `conf/` or `cfg/` if it would have made the jump. In any case, that is mere speculation.
+At first glance, using `config` seems to have all the advantages of the `task` directory without the any of downsides associated with using special extensions. Nonetheless, the convention hasn't caught on for non-Rails projects. The reason is unknown to me, but perhaps it as trivial as the the simple fact that the term `config` is six-characters long, whereas all conventional project directory names, that have managed to persist, are five or less and most often only three or four characters. It might seem a silly thing to get caught up on, but when a developer is looking at project file listings dozens of times a day or more, the fact the one entry should stick out excessively from the rest is what is commonly called an "eye-sore". And an "eye-sore" is plenty of reason to deter usage. It is interesting to wonder if Rails had chosen a shorter term, say `conf/` or `cfg/` if it would have made the jump. In any case, that is mere speculation.
 
 There are a few project's that support a `config` directory, and do so to good effect. Cucumber for example will look for either 'cucumber.yml', 'config/cucumber.yml' or '.config/cucumber.yml'.
 
@@ -42,11 +42,11 @@ The last convention really isn't a convention at all. Some project tools just de
 
 Hidden dot-files have their place, but they are best reserved for files that the developer will rarely if ever edit by hand. Generated files are the best example of this. The simple reason for this rule of thumb? If a developer doesn't see a file, the developer might not realize it exists and thus not know that he may need to edit the file.
 
-Crapfiles are not a horrible choice, though they do tend to clutter up project's root directory if too may are used. Better sorting by file listings would help this, but not completely nullify it. Some developers argue against their used because the `-file` suffix is rather redundant. And they are right, but it does provide a distinguishing tell clearly designating that these files are configuration files.
+Crapfiles are not a horrible choice, though they can clutter up a project's root directory. Better sorting of file listings would help, but not completely nullify the issue. Some developers argue against their use because the `-file` suffix is rather redundant. They are right. Yet it does provide a distinguishing tell that clearly distinguishes these files as configuration files.
 
 Task files are a good approach overall, and are especially suited to tools that can have multiple configurations or configuration profiles. But even if a project does not support multiple configurations, using a single ordinary file in the task directory will help keep project directories nice and neat --essentially co-opting the advantages of the `config` directory without the long six-character name.
 
-As for the `config` directory. If you are developing a Rails project, then that is were you would expect configuration files to go. And for Rails-only project tools that is the sensible choice. However, some have argued that `config` is just for Rails itself and should not be co-opted for project tool usage.
+As for the `config` directory. If you are developing a Rails project, then that is were you would expect configuration files to go. And for Rails-only project tools that is the sensible place to expect them. However, some have argued that `config` is just for Rails and should not be co-opted for other tools.
 
 Ordinary files, while seemingly the least problematic, also have nothing that makes them special, which probably accounts for why they are so rarely used. On one hand, their is a motivation to say, "forget all the rest, use ordinary files". And yet on the very opposite hand, there is a motivation toward saying, "just forget about using ordinary files at all".
 
@@ -55,9 +55,8 @@ Ordinary files, while seemingly the least problematic, also have nothing that ma
 
 So, is there a better way? That depends on how you look at it. One thing is for certain, there is no *perfect* way, but that doesn't exclude the possibility of compelling approach that mitigates most issues.
 
-One of the disadvantages of all of these approaches is that they make it difficult to share common configuration.
-
 The overarching problem here is simply the fact that so many conventions exist. With such a variety of naming conventions, it exacerbates the issue of cluttered project directories multiple times over.
+Another disadvantages of all of these approaches is that they make it difficult to share common configuration.
 
 In an effort to create a comprehensive solution, the [Courtier](http://github.com/rubyworks/courtier) project has been created. Courtier designate a single file, `Config.rb`, in which all tool configurations can be defined. A typical entry in this file is for test configuration, for example to configure the `qed` test tool we might designate:
 
@@ -86,5 +85,5 @@ provides the basic SimpleCov configuration which can be easily reused.
   end
 ```
 
-Courtier is still very much a work in progress. The exact API is still being hammered out, even the definitive name for the `Config.rb` file is still up for debate. But the overarching design is in place with numerous advantages over the scattered approaches of the past. Though some of the traditional approaches might still be more suited to very specific cases, most tools will benefit from the unified approach.
+Courtier is still very much a work in progress. The exact API is still being hammered out, even the definitive name for the `Config.rb` file is still up for debate. But the overarching design is in place with numerous advantages over the scattered approaches of the past. Though some of the traditional approaches might still be more suited to very specific cases, most tools will benefit from a unified approach.
 
