@@ -55,11 +55,11 @@ Ordinary files, while seemingly the least problematic, also have nothing that ma
 
 So, is there a better way? That depends on how you look at it. One thing is for certain, there is no *perfect* way, but that doesn't exclude the possibility of compelling approach that mitigates most issues.
 
-One of the disadvantages of all of these approaches is that they make it difficult to share common configuration. That's not always possible, of course, as some tools use YAML or plain text configuration files. But many tools use Ruby script for configuration, and in those case it would be possible.
+One of the disadvantages of all of these approaches is that they make it difficult to share common configuration.
 
 The overarching problem here is simply the fact that so many conventions exist. With such a variety of naming conventions, it exacerbates the issue of cluttered project directories multiple times over.
 
-In an effort to create a comprehensive solution, the [Confection](http://github.com/rubyworks/confection) project has been created. Confection designate a single file, `Confile.rb`, in which all tool configurations can be defined. A typical entry in this file is for test configuration, for example to configure the `qed` test tool we might designate:
+In an effort to create a comprehensive solution, the [Courtier](http://github.com/rubyworks/courtier) project has been created. Courtier designate a single file, `Config.rb`, in which all tool configurations can be defined. A typical entry in this file is for test configuration, for example to configure the `qed` test tool we might designate:
 
 ```ruby
   profile :coverage do
@@ -72,19 +72,7 @@ In an effort to create a comprehensive solution, the [Confection](http://github.
   end
 ```
 
-Confection allows configurations to be groups into profiles. Tool developers can take advantage of profiles as suite the needs of the tool (or not at all).
-
-Normally configurations are Ruby scripts, but Confection also allow plain text configurations (which can even be co-opted for YAML configuration if desired). For example, if YARD were to support Confection we might have:
-
-```ruby
-  config :yardopts, %{
-    --title "My App"
-    --private
-    lib
-    -
-    [A-Z]*.*
-  }
-```
+Courtier allows configurations to be grouped into profiles. Tool developers can take advantage of profiles as suite the needs of the tool (or not at all).
 
 The major advantage of using a single configuration file is the ability for variant configurations to share
 settings via local variables.
@@ -98,5 +86,5 @@ provides the basic SimpleCov configuration which can be easily reused.
   end
 ```
 
-Confection is still very much a work in progress. The exact API is still being hammered out, even the definitive name for the `Confile` is still up for debate. The the overarching design is in place and numerous advantages over the scattered approaches of the past.
+Courtier is still very much a work in progress. The exact API is still being hammered out, even the definitive name for the `Config.rb` file is still up for debate. But the overarching design is in place with numerous advantages over the scattered approaches of the past. Though some of the traditional approaches might still be more suited to very specific cases, most tools will benefit from the unified approach.
 
