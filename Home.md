@@ -2,12 +2,11 @@
 
 ## 2012
 
-* [[2012 05 13 Relative Require Rescue]]
 * [[2012 05 11 The Problem with Programming]]
 * [[2012 05 09 Proper Construction of a Class]]
 * [[2012 04 14 All Quiet on the Google Front]]
 * [[2012 04 13 Peanut Butter and Chocolate Handlebars]]
-* [[2012 03 21 Configuramus]]
+* [[2012 03 21 Configuration Rodeo]]
 * [[2012 02 25 Setting Priorities Trumps Warnings]]
 * [[DRAFT 2012 01 19 Rubys Unexceptional Exception Constructor]]
 
