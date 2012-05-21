@@ -40,7 +40,7 @@ The last convention really isn't a convention at all. Some project tools just de
 
 ## When to Use Which
 
-Hidden dot-files have their place, but they are best reserved for files that the developer will rarely if ever edit by hand. Generated files are the best example of this. The simple reason for this rule of thumb? If a developer doesn't see a file, the developer might not realize it exists and thus not know that he may need to edit the file.
+Hidden dot-files have their place, but they are best reserved for files that the developer will rarely if ever edit by hand. Generated files are the best example of this. The simple reason for this rule of thumb? If a developer doesn't see a file, the developer might not realize it exists and thus not know that he may need to edit the file. For developer's that still choose this course, I highly recommend using a dot-directory instead of a file. This ensures that no additional entries will clutter up the root project directory should more than one configuration file be necessary or useful.
 
 Crapfiles are not a horrible choice, though they can clutter up a project's root directory. Better sorting of file listings would help, but not completely nullify the issue. Some developers argue against their use because the `-file` suffix is rather redundant. They are right. Yet it does provide a distinguishing tell that clearly distinguishes these files as configuration files.
 
