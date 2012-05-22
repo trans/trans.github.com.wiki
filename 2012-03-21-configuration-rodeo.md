@@ -40,15 +40,15 @@ The last convention really isn't a convention at all. Some project tools just de
 
 ## When to Use Which
 
-Hidden dot-files have their place, but they are best reserved for files that the developer will rarely if ever edit by hand. Generated files are the best example. The simple reason for this stipulation? If a developer doesn't see a file, the developer might not realize it exists and thus not know that he may need to edit the file. For developer's that still choose this course, consider using a dot-directory instead of a file. This ensures that no additional entries will clutter up the root project directory should more than one configuration file be necessary or useful.
+Hidden dot-files have their place, but they are best reserved for files that the developer will rarely if ever need to edit. Generated files are the best example. The reason for this rule of thumb is simple. If a developer doesn't see a file, the developer might not realize it already exists or know that he/she may need to edit it. If dot-files do fit your use case, also consider using a dot-directory instead of just a file. This ensures that no additional entries will clutter up the root project directory should more than one configuration file prove necessary or useful.
 
-Crapfiles are not a horrible choice, though they can clutter up a project's root directory. Better sorting of file listings would help, but not completely nullify this issue. Some developers argue against the use of Crapfiles because the `-file` suffix is rather redundant. They are right. Yet the suffix does provide a distinguishing tell that clearly distinguishes these configuration files from other files.
+Crapfiles are not a horrible choice, but as the colorful name suggests, they are not nearly the best choice either. Some developers argue against the use of Crapfiles because the `-file` suffix is rather redundant. While that's a fair point, one can also argue that the suffix helps distinguish configuration files from other files. Since Crapfiles tend to standout, they are best suited to configurations that need frequent editing. A word of caution about naming, when you have a tool with a name like "Foreman" and it's configuration file is called "Procfile", things are obviously not very intuitive. Consider carefully if perhaps an ordinary file name would suffice instead --it can always be capitalized if it needs to have prominence.
 
-Task files are a good approach overall, and are especially suited to tools that can have multiple configurations or configuration profiles. But even if a project does not support multiple configurations, using a single ordinary file in the task directory will help keep project directories nice and neat --essentially co-opting the advantages of the `config` directory without the long six-character name.
+Task files are a good approach for tools that can have multiple configurations or configuration profiles.  But even if a project does not support multiple configurations, there is nothing stopping the `task` directory form holding ordinary files. Which means it could effectively co-opt the advantages of the `config` directory too.
 
-As for the `config` directory. If you are developing a Rails project, then that is were you would expect configuration files to go. And for Rails-only project tools that is the sensible place to expect them. However, some have argued that `config` is just for Rails and should not be co-opted for other tools.
+As for the `config` directory. If you are developing a Rails project, obviously that is the place for configuration files. While some have argued that `config` is just for Rails and should not be co-opted for plain Ruby projects, presumably to save confusion, that seems too strict a view. If using the `task` directory to the same end doesn't strike your fancy, then `config` is clearly the best place to put configuration files. The only good exception is when special prominence is needed that only a root level and unhidden file can bring.
 
-Ordinary files, while seemingly the least problematic, also have nothing that makes them special, which probably accounts for why they are so rarely used. On one hand, their is a motivation to say, "forget all the rest, use ordinary files". And yet on the very opposite hand, there is a motivation toward saying, "just forget about using ordinary files at all".
+Simple uncaptialized ordinary root level files, while seemingly the least problematic, also have nothing that makes them special, which probably accounts for why they are so rarely used. They might as well be placed in the `task` or `config` directory to avoid root directory clutter.
 
 
 ## Is there a Better Way?
@@ -56,9 +56,9 @@ Ordinary files, while seemingly the least problematic, also have nothing that ma
 So, is there a better way? That depends on how you look at it. One thing is for certain, there is no *perfect* way, but that doesn't exclude the possibility of compelling approach that mitigates most issues.
 
 The overarching problem here is simply the fact that so many conventions exist. With such a variety of naming conventions, it exacerbates the issue of cluttered project directories multiple times over.
-Another disadvantages of all of these approaches is that they make it difficult to share common configuration.
+Another disadvantage for all of these approaches, they make it difficult to share common configuration.
 
-In an effort to create a comprehensive solution, the [Courtier](http://github.com/rubyworks/courtier) project has been created. Courtier designate a single file, `Config.rb`, in which all tool configurations can be defined. A typical entry in this file is for test configuration, for example to configure the `qed` test tool we might designate:
+In an effort to create a comprehensive solution, the [RC](http://github.com/rubyworks/rc) project has been created. RC designate a single file, `Config.rb`, in which all tool configurations can be defined. A typical entry in this file is for test configuration. For example, to configure the `qed` test tool we might designate:
 
 ```ruby
   profile :coverage do
@@ -71,19 +71,13 @@ In an effort to create a comprehensive solution, the [Courtier](http://github.co
   end
 ```
 
-Courtier allows configurations to be grouped into profiles. Tool developers can take advantage of profiles as suite the needs of the tool (or not at all).
-
-The major advantage of using a single configuration file is the ability for variant configurations to share
-settings via local variables.
-
-Another advantage is to import configurations from other projects. For example, the QED project
-provides the basic SimpleCov configuration which can be easily reused.
+RC allows configurations to be grouped into profiles. Tool developers can take advantage of profiles to suite the needs of the tool (or not at all). The major advantage of using a single configuration file is the ability for variant configurations to share settings. Another advantage is to import configurations from other projects. For example, the QED project provides the basic SimpleCov configuration which can be easily reused.
 
 ```ruby
   profile :coverage do
-    config :qed, :from=>qed, :from_profile=>:simplecov
+    config :qed, :from=>[:qed, profile: simplecov]
   end
 ```
 
-Courtier is still very much a work in progress. The exact API is still being hammered out, even the definitive name for the `Config.rb` file is still up for debate. But the overarching design is in place with numerous advantages over the scattered approaches of the past. Though some of the traditional approaches might still be more suited to very specific cases, most tools will benefit from a unified approach.
+RC is still a work in progress, but the overarching design is in place with numerous advantages over the scattered approaches of the past. Though some of the traditional approaches might still be more suited to very specific cases, most tools can benefit from a unified approach.
 
