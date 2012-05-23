@@ -1,8 +1,8 @@
 # Real Metal
 
-One of the most regarded capabilities of Ruby, in contrast to many other programming languages, is its powerful meta-programming chops. While not every bit of the language is meta-programmable, the vast majority of it is.
+One of the most regarded capabilities of Ruby, in contrast to many other programming languages, is its powerful meta-programming chops. While not every bit of the language is meta-programmable, the vast majority of it is. But despite its prowess there is a serious weaknesses in its design: _The functions on which meta-coders depend have no guarantee_. 
 
-But despite its prowess there is a serious weaknesses in its design: _The functions on which meta-coders must depend have no guarantee_. Consider the most basic reflection method of determining the class of an object, fundamental to almost any meta-programming. We can write a class that completely subverts the ability to determine an objects class.
+Consider the most basic reflection method of determining the class of an object, fundamental to almost any meta-programming. We can write a class that completely subverts the ability to determine an objects class.
 
 ```ruby
 class Foo
