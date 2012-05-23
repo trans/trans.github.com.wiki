@@ -16,30 +16,29 @@ Because `Foo` has overridden the `#class` method, there is no way to determine t
 
 We can be thankful that most programs will, by simple happenstance, never tread on any of these important methods, and in the few cases where they might, most Ruby coders are aware enough to steer clear. Yet there are other cases not so easily handled. Consider Ruby's relatively new BasicObject class. It has the minimal number of methods necessary to function as an object in Ruby. This is excellent for the construction of open classes akin to OpenStruct, but consequently there is no way to find out what methods are defined on such an object because there is no such method as `#methods` or `#instance_methods`. Moreover, BasicObject is still not completely empty. It still defines `__id__`, `__send__`, `instance_eval` and `instance_exec` and a few others, without which an object simply wouldn't be usable.
 
-So basically Ruby has settled on a "close enough" approach to handling reflection and meta-programming. This is understandable to some degree. OOPL principles might be used to argue that no method should standout side the realm of the inheritance chain, and thus all methods are necessarily subject to overrides.
+So basically Ruby has settled on a "close enough" approach to handling reflection and meta-programming. But why should we be willing to settle for any risk at all? The main reason, I believe to be OOPL principles can be used to argue that no method should stand outside the realm of the inheritance chain, and thus all methods are necessarily subject to overrides. And though I have heard these arguments they are not convincing for the simple reason that meta-programming is by it's nature "_meta_".
 
-But why should there be any risk in the first place?
+As an experiment. I developed a small library to take the risk out of meta-coding. The library basically works as follows:
 
-I developed a small library to this end. It basically works as follows:
-
+```ruby
   $meta = Proc.new do |obj|
     Functor.new do |op, *a, &b|
       Kernel.instance_method(op).bind(obj).call(*a, &b)
     end
   end
 
-  $meta["FOO"].class #=> String
+  $meta["some string"].class #=> String
+```
 
-This meta-function works fairly well in most cases. However it has two shortcomings that make it essentially impractical for production use: 1) It is terribly inefficient, and 2) It doesn't work for BasicObject instances, since BasicObject doesn't include Kernel, Kernel methods can't be bound to them.
+This meta-function works fairly well in most cases. However it has three shortcomings that make it essentially impractical for production use: 1) It lacks module methods; 2) It is terribly inefficient; and 3) It doesn't work for BasicObject instances.
 
-Ideally, Ruby could provide a set of "meta-functions" that cannot be overridden in-class, and that use an alternate notation so as not to conflict with ordinary methods. These methods could all be defined in a special module but accessed via a special notation using `$` on regular objects:
+While my little library might be improved upon, ideally, Ruby would provide a set of "meta-functions" that cannot be overridden in-class, and that use an alternate notation so as not to conflict with ordinary methods. These methods could all be defined in a special module but accessed via a special notation using `$` on regular objects:
 
 ```ruby
  obj = Object.new
  obj$class #=> String
 ```
 
-Numerous other methods could be made available through this, in general all public Kernel methods are candidates for inclusion, though a few would come from Module and be just for classes and modules, such as `#instance_methods`.
+Numerous other methods would be made available through this, in general all public Kernel methods are candidates for inclusion, and a few Module methods usable just for classes and modules, such as `#instance_methods`.
 
-The robustness this would bring to Ruby meta-programming should not be understated. When a single line of code can so easily cause every object in a program to fail, it's not unreasonable to seek some guarantees.
-
+The robustness this would bring to Ruby meta-programming would be a great boon and should not be understated. When a single line of code can so easily cause every object in a program to fail, it's not unreasonable to prefer some guarantees. Moreover, it makes the meta-programmer's task much easier --he knows exactly what methods he can depend.
