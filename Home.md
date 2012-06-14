@@ -78,5 +78,3 @@
 
 * [[DRAFT 2011 09 08 Autoload Smells Like Denmark]]
 * [[DRAFT 2011 09 07 Kill the Proxy and Save Toplevel]]
-* [[DRAFT 2011 08 19]]
-* [[DRAFT 2011 05 05 A New Programming Language]]
