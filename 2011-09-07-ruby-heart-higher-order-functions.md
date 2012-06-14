@@ -1,6 +1,6 @@
 # Ruby Heart High-Order Functions
 
-Ruby Facets has a class called `Functor`. In common computer science parlance, "functor" simply an objectified function. Ruby already has more than it's share of these with Method, Proc and block objects. So what's does the Functor bring to the table? It is a little more that just a first-class function, rather it is a <i>higher-order function</i>. What it allows us to do is define a function that responds dynamically to a message call. Here is very basic example to clarify the idea.
+Ruby Facets has a class called [Functor](http://rubyworks.github.com/rubyfaux/?doc=http://rubyworks.github.com/facets/docs/facets-2.9.3/core.json#api-class-Functor). In common computer science parlance, "functor" simply an objectified function. Ruby already has more than it's share of these with Method, Proc and block objects. So what's does the Functor bring to the table? It is a little more that just a first-class function, rather it is a <i>higher-order function</i>. What it allows us to do is define a function that responds dynamically to a message call. Here is very basic example to clarify the idea.
 
 ```ruby
     require 'facets/functor'
