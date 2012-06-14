@@ -23,7 +23,7 @@ div { background: #fff }
 #content-wrapper { background: url(/assets/images/paperclip.png) no-repeat top left #fff; padding: 26px 54px; margin-left: -42px; }
 
 #content{ color: #111; padding: 10px 30px 20px 20px; margin: 0; background: transparent; border: 0px solid #ddd;  font-size: 0.9em; }
-#content h1 { color: #111; border-top: 0; }
+#content h1 { color: #111; border-top: 0; padding-top: 5px; }
 #content h2 { color: #111; }
 #content p { color: #111; text-shadow: 0 0 1px #aaa; font-family: serif; font-size: 1.2em; }
 
