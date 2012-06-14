@@ -1,6 +1,6 @@
 # Instance Variables as Syntax Sugar
 
-What are instance variables? If we think of them as a single unit we note that they represent an object *state*, which as a data structure is really nothing more than a *hash*. Indeed, it is quite feasible to forgo the use of instance variables altogether save one to serve as the object's state.
+What are instance variables? If we think of them as a single unit we note that they represent an object *state*, which as a data structure is really nothing more than a *hash*. Indeed, it is quite feasible to forgo the use of instance variables altogether save one, to serve as the object's state.
 
 ```ruby
   class Example
@@ -23,15 +23,15 @@ What are instance variables? If we think of them as a single unit we note that t
   end
 ```
 
-So if instance variables are essentially a hash, why is it that we cannot work with them as such? In other words why not have `@` just represent a syntax sugar for a special hash --even if it's not a stand Ruby Hash instance under the hood, why not let it behave as it it were? With such a change handling instance variables immediately become much easier and intuitive since we can apply all our knowledge if hashses.
+So if instance variables are essentially a hash, why is it that we cannot work with them as such? In other words, why not have `@` just represent a syntax sugar for a special hash (even if it's not a standard Ruby Hash instance under the hood, it can behave as if it were). With such a change, handling instance variables immediately become much easier and intuitive since we can apply all our knowledge if hashes.
 
-To look up an instance variable give a variable name can be done with:
+Some neat capabilities immediately become apparent. Looking up an instance variable give a variable name can be done with:
 
 ```ruby
   @[name]
 ```
 
-Assigning an instance variable likewise becomes:
+Assigning an instance variable likewise can be done with:
 
 ```ruby
   @[name] = value
@@ -39,22 +39,23 @@ Assigning an instance variable likewise becomes:
 
 No longer would the long-winded `instance_variable_get` and `instance_variable_set` be needed.
 
-Take a more complex example. Have you ever wanted to reproduce the name and values of an object instance variables. It's not uncommon really. Any type of object serialization is going to need such a routine -- YAML, Marshal, etc. To do this presently requires some rather verbose code:
+Let's take a more complex example. Have you ever wanted to reproduce the name and values of an object instance variable. It's not uncommon really. Any type of object serialization is going to need such a routine -- YAML, Marshal, etc. To do this presently requires some verbose code:
 
 ```ruby
   hash = {}
   instance_variables.each do |var|
     hash[var] = instance_variable_get(var)
   end
+  hash
 ```
 
-But with `@` suger we can simply use:
+But with `@` sugar we can simply use:
 
 ```ruby
   hash = @.to_h
 ```
 
-Or iterate over them with:
+Or if we just want to iterate over them:
 
 ```ruby
   @.each do |k,v|
@@ -62,8 +63,8 @@ Or iterate over them with:
   end
 ```
 
-All Enumerable methods would be at our disposal.
+Since we have #each, then all Enumerable methods would be at our disposal.
 
-For a public interface `instance_variables` would reference the internal `@` instead of just the list of instance variable names.
+For a public interface `instance_variables` could reference the internal `@` instead of just the list of instance variable names. We could deprecate `#instance_variable_get` and `#instance_variable_set` altogether.
 
-By recognizing the nature of instance variables and applying the preexisting functionality of Hash we gain much greater capability while using fewer brain cells to do it. That's always a big win.
+By recognizing the nature of instance variables and applying the preexisting functionality of Hash, we gain much greater capability while using fewer brain cells to do it. And that's always a win.
