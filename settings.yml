@@ -8,11 +8,11 @@ description:
 
 menu:
 - title: Blog
-  href: /index.html
+  href: /
 - title: Projects
-  href: /Projects/index.html
+  href: /Projects/
 - title: Tools
-  href: /Tools/index.html
+  href: /Tools/
 - title: Reads
-  href: /Reads/index.html
+  href: /Reads/
 
