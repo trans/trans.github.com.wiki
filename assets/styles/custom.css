@@ -20,7 +20,7 @@ div { background: #fff }
 
 #ad { padding: 25px 0; clear: both; }
 
-#content{ color: #111; padding: 10px 20px; margin: 0; background: uri(/assets/images/paperclip.png) no-repeat top right #fff; }
+#content{ color: #111; padding: 10px 20px; margin: 0; background: url(/assets/images/paperclip.png) no-repeat top right #fff; }
 #content h1 { color: #111; }
 #content h2 { color: #111; }
 #content p { color: #111; text-shadow: 0 0 1px #aaa; font-family: serif; font-size: 1.2em; }
