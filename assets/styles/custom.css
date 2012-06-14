@@ -28,7 +28,7 @@ div { background: #fff }
 #content p { color: #111; text-shadow: 0 0 1px #aaa; font-family: serif; font-size: 1.2em; }
 
 #comments {
-  background: #fff;
+  background: #fff; margin-top: 20px;
 }
 
 #footer{
@@ -39,6 +39,6 @@ div { background: #fff }
 
 .path {
   color: #aaa;
-  padding: 0 25px;
+  padding: 5px 40px;
 }
 
