@@ -7,12 +7,12 @@ description:
   Trans Programming Blog
 
 menu:
-- title: I BLOG
-  href: /
-- title: I MAKE
-  href: /I-MAKE
-- title: I USE
-  href: /I-USE
-- title: I READ
-  href: /I-READ
+- title: Blog
+  href: /index.html
+- title: Projects
+  href: /Projects/index.html
+- title: Tools
+  href: /Tools/index.html
+- title: Reads
+  href: /Reads/index.html
 
