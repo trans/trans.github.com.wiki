@@ -2,6 +2,7 @@
 
 ## 2012
 
+* [[2012 06 13 Instance Variables as Syntax Sugar]]
 * [[2012 05 23 Real Metal]]
 * [[2012 05 11 The Problem with Programming]]
 * [[2012 05 09 Proper Construction of a Class]]
@@ -75,7 +76,6 @@
 ## Drafts
 
 * [[DRAFT 2011 09 08 Autoload Smells Like Denmark]]
-* [[DRAFT 2011 09 07 Instance Variables as Syntax Sugar]]
 * [[DRAFT 2011 09 07 Kill the Proxy and Save Toplevel]]
 * [[DRAFT 2011 09 06 Give Me Your Common Core Extensions]]
 * [[DRAFT 2011 08 19]]
