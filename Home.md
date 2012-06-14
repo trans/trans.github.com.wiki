@@ -2,7 +2,9 @@
 
 ## 2012
 
-* [[2012 06 14 Give Me Your Common Core Extensions]]
+* [[2012 06 17 Kill the Proxy and Save Toplevel]] (DRAFT)
+* [[2012 06 16 Autoload Smells Like Denmark]] (DRAFT)
+* [[2012 06 14 Give Me Your Common Core Extensions]] (DRAFT)
 * [[2012 06 13 Instance Variables as Syntax Sugar]]
 * [[2012 05 23 Real Metal]]
 * [[2012 05 11 The Problem with Programming]]
@@ -73,8 +75,3 @@
 * [[2006 08 17 Main is a DRY Pain]]
 * [[2006 07 23 Taming the File System Zoo]]
 * [[2006 07 22 From Singleton to Legion]]
-
-## Drafts
-
-* [[DRAFT 2011 09 08 Autoload Smells Like Denmark]]
-* [[DRAFT 2011 09 07 Kill the Proxy and Save Toplevel]]
