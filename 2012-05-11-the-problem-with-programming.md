@@ -37,8 +37,3 @@ More complex functions could be provided, such as physical formulae for bouncing
 I do not believe we must be overly concerned about the exact hierarchical structure nor use of terms these constructs take. A general pattern will arise that developers will adopt as conventions. Such system of conventions tends to be reliable enough for such matters.
 
 Now, taking this notion a step further, let us propose a universally available resource for creating and editing these semantic constructions. From which, they could be utilized as a general resource by all developers.
-
-
-
----
-Random Thought: Simplify YAML to a single type that has a description and a sequence/mapping?
