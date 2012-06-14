@@ -10,4 +10,4 @@ So, I plan to find a new home for my other non-mirrored lists as well. And somet
 
 Speaking of time. I've now been on hold for two-hours. I think it's time the throw in the old towel. I have a lot of "Googleblechs!" to clean up.
 
-[UPDATE] A few days after I wrote this, Google _mysteriously_ fixed the issue, and now all mailing-lists are back online. I graciously concede that they have saved themselves from my abandonment, but *only* for the fact that there are no comparable alternatives.
+**[UPDATE]** A few days after I wrote this, Google _mysteriously_ fixed the issue, and now all mailing-lists are back online. I graciously concede that they have saved themselves from my abandonment, but *only* for the fact that there appear to be no comparable alternatives.
