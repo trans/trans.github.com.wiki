@@ -19,7 +19,7 @@ div { background: #fff }
 #nav ul li:hover{ color: #222; }
 #nav .path {
   color: #aaa;
-  padding: 10px 25px;
+  padding: 5px 20px;
 }
 
 #ad { padding: 25px 0; clear: both; }
