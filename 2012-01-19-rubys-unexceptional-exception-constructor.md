@@ -52,9 +52,10 @@ RuntimeError: This is an Error!
 
 Nope. No caller in sight. So where did it go? Turns out Ruby is setting the caller via the error's `#set_backtrace` method and doesn't depend on the initializer to handle it at all. This seems rather odd, since it was keen on letting the initializer handle the message argument, and would blow-up if the class won't take it.
 
-So the upshot is that we can't customize an exceptions initializer
+So the upshot seems to be that we can't customize an exceptions initializer adn expect `#raise` to play along.
 
+I actually had another point to make about how things gets even worse. Unfortunately had to take care of other chores and by the time I got back to this blog post (months later) I forgot what these "worse things" were. I think it had something to do with how `#message` calls `#to_s` rather then returning the message passed to the initializer. But as said I am not certain now. 
 
-But wait, it gets worse.
+My conclusion however is this. I was attempting to make use of an Exception class as something more than a mere container for a string message for the [Assay](http://github.com/rubyworks/assay) project. That is when I ran into these oddities which made doing so quite unpleasant. To my dismay I ended up abandoning the approach. I brought some aspects of this up in a [issue report](http://bugs.ruby-lang.org/issues/5898).
 
-Here is the relevant source code: https://github.com/ruby/ruby/blob/trunk/eval.c#L507-593
+For reference, here is the relevant Ruby [source code](https://github.com/ruby/ruby/blob/trunk/eval.c).
