@@ -60,17 +60,17 @@
 
 		<div id="nav">
       {{{menu_html}}}
-
-      {{#not_home?}}
-      <div class="path" style="clear: both;" >
-        <b>source</b>: {{page_title}}
-      </div>
-      {{/not_home?}}
 		</div>
 
 		<article>
       <div id="content-wrapper">
     	<div id="content">
+        {{#not_home?}}
+        <div class="path" style="clear: both;" >
+          <b>source</b>: {{page_title}}
+        </div>
+        {{/not_home?}}
+
 {{{content}}}
       </div>
       </div>
