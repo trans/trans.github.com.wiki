@@ -3,7 +3,6 @@
 ## 2012
 
 * [[2012 06 17 Kill the Proxy and Save Toplevel]] (DRAFT)
-* [[2012 06 15 Give Me Your Common Core Extensions]] (DRAFT)
 * [[2012 06 14 Autoload Smells Like Denmark]]
 * [[2012 06 13 Instance Variables as Syntax Sugar]]
 * [[2012 05 23 Real Metal]]
