@@ -11,7 +11,7 @@
 * [[2012 04 13 Peanut Butter and Chocolate Handlebars]]
 * [[2012 03 21 Configuration Rodeo]]
 * [[2012 02 25 Setting Priorities Trumps Warnings]]
-* [[DRAFT 2012 01 19 Rubys Unexceptional Exception Constructor]]
+* [[2012 01 19 Rubys Unexceptional Exception Constructor]]
 
 ## 2011
 
