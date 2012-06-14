@@ -14,6 +14,8 @@ This division not only gives us guidance on how to organize our classes, but als
 write methods for our classes --by attempting to use the minimum number of necessary fundamental
 methods.
 
-For Ruby's Hash, the fundamental methods are `#fetch`, `#store`, `#key?`, `#delete`, `#each`, `#size` in addition to any necessary equality methods, such as `#==`. There are, of course, Ruby system methods also, such as `#hash` and `#inspect`, but we can take them for granted. All other methods, such as `#update` and `#` can be built from these methods.
+For Ruby's Hash, the fundamental methods are more or less `#fetch`, `#store`, `#delete`, `#keys`, `#key?` and perhaps `#size` in addition to any necessary equality methods, such as `#==`. There are, of course, Ruby system methods also, such as `#hash` and `#inspect`, but we can take them for granted. All other methods, such as `#update` and `#each` can be built from these methods.
 
+Of course Ruby's Hash isn't actually implemented in this way. But is **should** be! This kind of design I call "CRUDifed", because the fundamental methods of any class are generally the ones that represent create, read, update and delete functions.
 
+Who would have ever though this was good advice? "Make your models CRUDy!" :-)
