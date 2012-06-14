@@ -42,14 +42,14 @@ How does one translate this to Handlbars.js? It isn't a straight forward process
     {{/class}}
   {{/if_methods_by}}
 
-  ... and so on for each combination of scope and sight ...
+  ... ditto for each combination of scope and sight ...
 
 {{/methods_categorized}}
 ```
 
-Thanks goodness there are only six combinations!
+Thank goodness there are only six combinations!
 
-Of course, there is way around this explosion in code. We can use a single block helper, but only if we render the `h3` and `ul` tags via the block helper.
+Of course, there is a way around this explosion in code. We can use a single block helper, but only if we render the `h3` and `ul` tags via the block helper too.
 
 ```javascript
 Handlebars.registerHelper('methods_categorized', function(block) {
