@@ -1,11 +1,11 @@
 # [DRAFT] THE PROBLEM WITH PROGRAMMING
 
-Programming is the art of tying thought to syllogism. The programmer must take an often nebulous idea and encode it into a symbolic logical language. By it's very nature then, there is gap that must be breached between the thoughts of the programmer --harder still the thoughts of his client, and the 
-construction of their autonomic model. This then is the problem of programming -- finding ways 
-to shrink the gap.
+Programming is the art of tying thought to syllogism. The programmer must take an often nebulous idea and encode it into a symbolic logical language. By it's very nature then, there is gap that must be breached between the thoughts of the programmer (harder still the thoughts of his client) and the 
+construction of their autonomic model. This then is the problem of programming: finding ways 
+to shrink that gap.
 
 At it's root a program is a series of logical ones and zeros, arranged just-so to create what can best be
-analogized to the non-programmer as the falling of dominos.
+analogized to the non-programmer as the falling of dominoes.
 
 ...
 
