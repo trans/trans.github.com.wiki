@@ -60,15 +60,15 @@
 
 		<div id="nav">
       {{{menu_html}}}
+
+      {{#not_home?}}
+        <b class="path">&gt; {{page_title}}</b>
+      {{/not_home?}}
 		</div>
 
 		<article>
       <div id="content-wrapper">
     	<div id="content">
-        {{#not_home?}}
-          <b class="path">&gt; {{page_title}}</b>
-        {{/not_home?}}
-
 {{{content}}}
       </div>
       </div>
