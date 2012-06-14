@@ -1,4 +1,6 @@
-Ruby has a very cool feature called `auotload`. With autoload, any undefined constant can automatically trigger loading a library script. Effectively this gives Ruby a convenient means of lazy loading. For example, lets say some of our app's executable scripts ultimately use the ANSI library, but others do not. We can use `autoload` to only load the ANSI library when it is needed.
+# Autoload Smells Like Denmark
+
+Ruby has a very cool feature called *autoload*. With autoload, any undefined constant can automatically trigger the loading of a library file. Effectively this gives Ruby a convenient means of lazy loading. For example, lets say some of our app's executable scripts ultimately use the ANSI library, but others do not. We can use `autoload` to only load the ANSI library when it is needed.
 
 ```ruby
 autoload ANSI, 'ansi'
@@ -12,6 +14,6 @@ For the first, this means that any overriding of #require will not be supported 
 
 On the second case the issue seems much more complicated, and a solution seems so unlikely that Matz has called for #autoload to be [removed](http://bugs.ruby-lang.org/issues/5653) from Ruby by v3.0.0. That's a long way off but just the same it doesn't bode well for autoload. 
 
-Now that Matz has effectively declared `#autoload` a code smell, I wonder if developers will take head and stop using it? I have my doubts --it's just too damn convenient. I just wish it would use Kernel#require so I could use it along with Rolls.
+Now that Matz has effectively declared `#autoload` a code smell, I wonder if developers will take heed and stop using it? I have my doubts --it's just too damn convenient. I just wish it would use `Kernel#require` so I could use it along with Rolls.
 
 
