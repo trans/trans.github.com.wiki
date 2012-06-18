@@ -8,3 +8,4 @@ extra_pages:
   - Reads.md
 exclude:
   - .gitignore
+  - Rulefile
