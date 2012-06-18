@@ -86,7 +86,7 @@ Then our Handlebars template becomes the very simple:
 {{/methods_categorized}}
 ```
 
-But what on earth have we done!? Pursuing the ideal of keeping our views cleansed of logic, and DRY, we've ended up putting our view in our logic! You would think this is an obvious "no no" too, but look at some of the examples on [Handlebars.js](http://handlebarsjs.com/) website and you will see they do do this quite regularly.
+But what on earth have we done!? Pursuing the ideal of keeping our views cleansed of logic, and DRY, we've ended up putting our view in our logic! You would think this is an obvious "no no" too, but look at some of the examples on [Handlebars.js](http://handlebarsjs.com/) website and you will see they do this quite regularly.
 
 Perhaps there is a more appropriate way to handle the above example, and I am all ears. But after giving the whole concept of keeping the "chocolate" separate from the "peanut butter", I've come to the conclusion that it's really not so ideal. Like Reese's, mixing views and logic can be a good thing. The trick is limiting the logic to particular domain, let's call it "view logic" as opposed to "data logic".
 
@@ -97,5 +97,5 @@ View logic should be limited to these purposes:
 * Categorizing
 * Formatting
 
-By limiting our view logic to these activities, I say we have achieved the ideal of "logic-less templates". By being zealots about the logic-less concept we end-up just creating the opposite problem of mixing our templates into our logic, which is just as bad, if not worse. Template engines, like Handlebars.js, would do well to take this into account and expand their capabilities to include more flexible conditions, sorting, categorizing and formatting constructs and helpers, out of the box.
+By limiting our view logic to these activities, I say we have achieved the ideal of "logic-less templates". By being zealots about the logic-less concept we end-up just creating the opposite problem of mixing our templates into our logic, which is just as bad, if not worse. Template engines, like Handlebars.js, would do well to take this into account and expand their capabilities to include more flexible conditions, sorting, categorizing and formatting constructs and helpers out of the box.
 
