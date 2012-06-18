@@ -6,4 +6,5 @@ extra_pages:
   - Projects.md
   - Tools.md
   - Reads.md
-
+exclude:
+  - .gitignore

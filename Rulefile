@@ -1,0 +1,49 @@
+#!/usr/bin/env ruby
+
+# Fire Rules!
+
+ignore 'site', 'build'
+
+SITE_URI = "git@github.com:trans/trans.github.com.git"
+WIKI_URI = "git@github.com:trans/trans.github.com.wiki.git"
+
+desc "pull down any upstream changes from wiki"
+task "wiki:pull" do
+#  if File.exist?('wiki')
+    system "git pull origin master"
+#  else
+#    system "git clone #{WIKI_URI} wiki"
+#  end
+end
+
+desc "Build static site from wiki."
+task "site:build" => "wiki:pull" do
+  #FileUtils.rm_r "build" if File.exist?("build")
+  system "jekyll"
+end
+
+desc "preview static site using thin server"
+task "site:preview" do
+  system "thin start -A site -c _site"
+end
+
+desc "pull down any upstream changes from website"
+task "sync:update" do
+  if File.exist?('_sync')
+    system "cd _sync; git pull origin master"
+  else
+    system "git clone #{SITE_URI} _sync"
+  end
+end
+
+desc "sync to actual site"
+task "sync:copy" => ["sync:update"] do
+  system "rsync -arv --del --exclude .git* _site/ _sync/"
+end
+
+desc "push changes up to website"
+task "sync:push" do
+  system "cd _sync; git push orgin master"
+end
+
+# TODO: Note that fire isn't working right from subdirectory. FIX!!!
