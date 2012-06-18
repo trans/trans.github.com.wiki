@@ -1,0 +1,9 @@
+---
+markdown: redcarpet
+pygments: true
+extra_pages: 
+  - Home.md
+  - Projects.md
+  - Tools.md
+  - Reads.md
+

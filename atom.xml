@@ -1,0 +1,27 @@
+---
+layout: nil
+---
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+ 
+ <title>7R4N5C0D3</title>
+ <link href="http://trans.github.com/atom.xml" rel="self"/>
+ <link href="http://trans.github.com/"/>
+ <updated>{{ site.time | date_to_xmlschema }}</updated>
+ <id>http://trans.github.com/</id>
+ <author>
+   <name>Trans</name>
+   <email>transfire@gmail.com</email>
+ </author>
+
+ {% for post in site.posts %}
+ <entry>
+   <title>{{ post.title }}</title>
+   <link href="http://trans.github.com{{ post.url }}"/>
+   <updated>{{ post.date | date_to_xmlschema }}</updated>
+   <id>http://trans.github.com{{ post.id }}</id>
+   <content type="html">{{ post | post_summary | xml_escape }}</content>
+ </entry>
+ {% endfor %}
+ 
+</feed>
