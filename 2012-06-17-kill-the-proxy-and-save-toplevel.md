@@ -29,23 +29,23 @@ Unfortunately it has some other negative side effects as well. For instance, one
   NoMethodError: undefined method `define_method' for main:Object
 ```
 
-For a very long time I have advocated that both of the these issues be banished by changing the top level into a self extended module instead of the current half-baked proxy.
+For a very long time I have advocated that both of the these issues be banished by changing the top level into a self extended module instead of the current half-baked proxy. In effect:
 
 ```ruby
-  module TOPLEVEL
+  module MAIN
     extend self
   end
 ```
 
-When a Ruby script is executed it would be executed from within this TOPLEVEL namespace. With it, all expected functionality is available to us, such as `def`, as well as the module methods that we would likewise except, such as `define_method`. Methods defined in TOPLEVEL would no longer invade every object, leaving us free to use the top level as serves our application best.
+When a Ruby script is executed it would be executed within this MAIN namespace. With it, all expected functionality is available to us, such as `def`, as well as the module methods like `define_method`. Methods defined in MAIN would no longer invade every object, leaving us free to use the top level as serves our application best.
 
-Some neat side effects of this approach include the ability to include TOPLEVEL in class definitions if it suits our usecase, as well as calling on methods defined on MAIN.
+Some neat side effects of this approach include the ability to include MAIN in class definitions if it suits our usecase, as well as calling on methods defined on MAIN.
 
 ```ruby
   class Cool
     def hello_world
-      if TOPLEVEL.method_defined?(hello_world)
-        TOPLEVEL.hello_world
+      if MAIN.method_defined?(hello_world)
+        MAIN.hello_world
       else
         "Not so worldy, hello."
       end
@@ -53,4 +53,4 @@ Some neat side effects of this approach include the ability to include TOPLEVEL 
   end
 ```
 
-But by far my favourite use of such a design is the ability to use the top level for Ruby-based DSL scripting. For a familiar example consider Rake. Rake has a Rake::DSL module which is included in a special execution context where rake files are evaluated via special loading code. But with TOPLEVEL, it would be possible to mix Rake::DSL directly into it and then rake files could be loaded with a simple `require`.
+But by far my favourite use of such a design is the ability to use the top level for Ruby-based DSL scripting. For a familiar example consider Rake. Rake has a Rake::DSL module which is included in a special execution context where rakefiles are evaluated via special loading code. But with MAIN, it would be possible to mix Rake::DSL directly into it and then rakefiles could be loaded with a simple local `require`.
