@@ -6,6 +6,9 @@ author: trans
 description:
   Trans Programming Blog
 
+layouts:
+  atom.xml: ~
+
 menu:
 - title: Blog
   href: /
