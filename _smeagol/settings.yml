@@ -9,6 +9,8 @@ description:
 layouts:
   atom.xml: ~
 
+index: ~
+
 menu:
 - title: Blog
   href: /
