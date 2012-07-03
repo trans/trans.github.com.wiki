@@ -10,6 +10,7 @@ layouts:
   atom.xml: ~
 
 index: ~
+rss: true
 
 menu:
 - title: Blog
