@@ -3,6 +3,7 @@ body{ padding: 0; margin: 0; }
 
 #container{
   margin: 40px auto; padding 0; width: 780px; background: #fff; opacity: 0.9; color: #222;
+  box-shadow: 2px 2px 2px #222; border: 1px solid #aaa; border-radius: 10px; 
 }
 
 #header{
@@ -18,11 +19,10 @@ body{ padding: 0; margin: 0; }
 
 #ad { padding: 25px 0; clear: both; }
 
-#content-wrapper { padding: 10px; box-shadow: 10px 10px 10px #222; 
-                   border: 1px solid #ccc; border-radius: 10px; }
+#content-wrapper { padding: 10px; }
 
 #content{ color: #111; padding: 10px; margin: 0; background: transparent;
-          border: 0px solid #ddd; font-size: 0.9em; text-align: justify; }
+          font-size: 0.9em; text-align: justify; }
 #content h1 { border-top: 0; padding-top: 0px; }
 #content h2 {  }
 #content p { text-shadow: 0 0 1px #aaa; font-size: 1.2em; }
