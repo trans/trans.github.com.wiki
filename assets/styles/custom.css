@@ -1,4 +1,5 @@
-html { margin: 0; padding: 0; background: url(/assets/images/landscape.jpg) no-repeat; color: #ccc; }
+html { margin: 0; padding: 0; background: url(/assets/images/liquid-ruby.jpg) no-repeat center;
+       color: #ccc; }
 body{ padding: 0; margin: 0; }
 
 #container{
