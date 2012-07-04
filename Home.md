@@ -2,6 +2,7 @@
 
 ## 2012
 
+* [[2-12 07 04 Crossing the Assets Divide]]
 * [[2012 06 17 Kill the Proxy and Save Toplevel]]
 * [[2012 06 14 Autoload Smells Like Denmark]]
 * [[2012 06 13 Instance Variables as Syntax Sugar]]
