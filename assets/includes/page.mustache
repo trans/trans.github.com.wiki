@@ -3,6 +3,12 @@
 <div id="content-wrapper">
 <div id="content">
 
+{{#post?}}
+<div class="path" style="clear: both; float: right;" >
+  {{ post_date }}
+</div>
+{{/post?}}
+
 {{{ content }}}
 
 </div>
