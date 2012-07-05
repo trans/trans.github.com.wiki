@@ -5,3 +5,5 @@ Working on [Smeagol](http://github.com/rubyworks/smeagol), a read-only Gollum se
 As it has become the fashion in web-design, stylesheets, javascripts, images, and so on are placed in a single `assets/` directory. (Even without an `assets/` directory, asset files are generally placed in central bins such as `images/`.)  Because of this there is no straight forward way to determine which files are for content and which are for site design. So, as it happens, there turns out to be a need to divide the assets in two. One directory for design and another for content.
 
 I now find myself with the unenviable decision of what to name these two directories. Do I keep `assets/` for design or content? And what do I name the other directory? Or should I use two new names altogether?
+
+[UPDATE] At present I have opted to keep `assets/` for design-related files and move content assets to `media/`. Technically, it turns out it doesn't matter where the content file go as long as it is not in `assets/`. 
