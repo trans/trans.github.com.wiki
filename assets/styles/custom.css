@@ -3,7 +3,7 @@ html { margin: 0; padding: 0; background: url(/assets/images/liquid-ruby.jpg) no
 body{ padding: 0; margin: 0; }
 
 #container{
-  margin: 40px auto; padding 0; width: 780px; background: #fff; opacity: 0.9; color: #222;
+  margin: 40px auto; padding 0; width: 780px; background: #fff; color: #222;
   box-shadow: 2px 2px 2px #222; border: 1px solid #aaa; border-radius: 10px; 
 }
 
