@@ -6,4 +6,4 @@ As it has become the fashion in web-design, stylesheets, javascripts, images, an
 
 I now find myself with the unenviable decision of what to name these two directories. Do I keep `assets/` for design or content? And what do I name the other directory? Or should I use two new names altogether?
 
-[UPDATE] At present I have opted to keep `assets/` for design-related files and move content assets to `media/`. Technically, it turns out it doesn't matter where the content file go as long as it is not in `assets/`. 
+[UPDATE] At present I have opted to keep `assets/` for design-related files and move content assets to `media/`. Technically, it turns out that it doesn't matter where the content files go as long as it is not in `assets/`. 
