@@ -1,9 +1,9 @@
-html { margin: 0; padding: 0; background: url(/assets/images/amiga1000.jpg) no-repeat top center;
+html { margin: 0; padding: 0; background: url(/assets/images/amiga2000.jpg) no-repeat top right;
        color: #ccc; background-attachment:fixed; }
 body{ padding: 0; margin: 0; }
 
 #container{
-  margin: 40px auto; padding 0; width: 780px; background: #fff; color: #222;
+  margin: 40px auto; padding 0; width: 720px; background: #fff; color: #222;
   box-shadow: 2px 2px 2px #222; border: 1px solid #aaa; border-radius: 10px; 
 }
 

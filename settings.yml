@@ -6,10 +6,9 @@ author: trans
 description:
   Trans Programming Blog
 
-layouts:
-  atom.xml: ~
+static: true
 
-index: ~
+index: Home
 rss: true
 
 menu:
