@@ -135,7 +135,7 @@ article h1 {
 }
 
 #content h1 {
-	border-top: 4px solid #aaa;
+	/* border-top: 4px solid #aaa; */
 	margin-top: 1em;
 	margin-bottom: 1em;
 	padding-top: 0.5em;
