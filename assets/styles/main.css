@@ -51,13 +51,13 @@ table {
 
 /* Main styles */
 body {
-  font-family: 'Jura', sans-serif;
+  font-family: monospace, sans-serif;
 	font-size: 14px;
 	line-height: 1.4em;
 }
 
 a {
-	color: #4183C4;
+	color: #226;
 	text-decoration: none;
   font-weight: bold;
 }
