@@ -1,5 +1,5 @@
 html { margin: 0; padding: 0; background: url(/assets/images/amiga2000.jpg) no-repeat top right;
-       color: #ccc; background-attachment:fixed; }
+       color: #222; background-attachment:fixed; }
 body{ padding: 0; margin: 0; }
 
 #container{
@@ -8,7 +8,7 @@ body{ padding: 0; margin: 0; }
 }
 
 #header{
-  height: 50px; margin: 0; padding: 40px 20px 20px 20px; font-size: 36px; 
+  height: 50px; margin: 0; padding: 40px 10px 20px 10px; font-size: 36px; 
 }
 #header h1 { margin-top: 20px; color: #55f; text-shadow: 0px 0px 10px #aaa; }
 #header h2 { color: #5f5; text-shadow: 0px 0px 5px black; padding: 5px 0 20px 15px; }
@@ -22,11 +22,10 @@ body{ padding: 0; margin: 0; }
 
 #content-wrapper { padding: 10px; }
 
-#content{ color: #111; padding: 10px; margin: 0; background: transparent;
-          font-size: 0.9em; text-align: justify; }
+#content{ color: #111; padding: 20px; margin: 0; background: transparent; text-align: justify; }
 #content h1 { border-top: 0; padding-top: 0px; }
 #content h2 {  }
-#content p { text-shadow: 0 0 1px #aaa; font-size: 1.2em; }
+#content p { text-shadow: 0 0 1px #555; font-size: 1.2em; }
 #content li a { font-weight: bold; }
 
 #content .path {
@@ -46,4 +45,4 @@ body{ padding: 0; margin: 0; }
 }
 #footer .tiger { background: transparent; height: 300px; }
 
-.post-date { font-family: monospace; color: #777; }
+.post-date { font-family: monospace; color: #555; }
