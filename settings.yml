@@ -1,18 +1,24 @@
 ---
-url: http://trans.github.com
-source_url: http://github.com/trans
-title: 7R4N5.C0D3
+title : 7R4N5.C0D3
 author: trans
+
 description:
   Trans Programming Blog
 
-static: true
+url: http://trans.github.com
+source_url: http://github.com/trans
 
-index: Home
-rss: true
+index : Home
+rss   : true
 
+static: public
+
+site:
+  origin: git@github.com:trans/trans.github.com.git
+
+# no longer used, but we will leave it for now
 menu:
-- title: Blog
+- title: Home
   href: /
 - title: Projects
   href: /Projects/
