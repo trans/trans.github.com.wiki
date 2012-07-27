@@ -11,10 +11,9 @@ source_url: http://github.com/trans
 index : Home
 rss   : true
 
-static: public
-
 site:
   origin: git@github.com:trans/trans.github.com.git
+  stage: _site
 
 # no longer used, but we will leave it for now
 menu:
