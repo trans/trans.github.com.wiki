@@ -39,7 +39,7 @@
 * [[2010 02 25 Code Identity]]
 * [[2010 02 14 Mocking Mocks]]
 * [[2010 02 08 Those Damn Version Numbers]]
-* [[2010 02 04 Trygve Reenskaug's DCI Architecture]]
+* [[2010 02 04 Trygve Reenskaugs DCI Architecture]]
 
 ## 2009
 
