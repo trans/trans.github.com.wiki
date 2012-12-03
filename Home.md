@@ -3,7 +3,7 @@
 ## 2012
 
 * [[2012 12 04 About those Refinements]]
-* [[2012 12 02 Evolution of a Programmer]] 
+* [[2012 12 01 Evolution of a Programmer]] 
 * [[2012 07 04 Crossing the Assets Divide]]
 * [[2012 06 17 Kill the Proxy and Save Toplevel]]
 * [[2012 06 14 Autoload Smells Like Denmark]]
