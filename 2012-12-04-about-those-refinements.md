@@ -1,4 +1,4 @@
-# Refinements
+# About those Refinements
 
 Well, after a ridiculously long discussion about refinements, it's finally become clear what Matz is up to. It would have helped if he had mentioned from the start that he's patterning them directly off of Smalltalk wrappers and CLOS method combinations. Instead we get [this](http://bugs.ruby-lang.org/projects/ruby-trunk/wiki/RefinementsSpec) "offical" spec. Hardly. It was only thanks to Charles Nutters careful [analysis](https://bugs.ruby-lang.org/issues/4085#note-217) that I was able to to get a clear picture. Oh, the time and data that could have been saved!
 
