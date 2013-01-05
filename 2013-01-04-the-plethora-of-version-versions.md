@@ -25,11 +25,11 @@ So I created the new project --actually it was some time ago, but I ran into tha
 * [VersionSorter](https://github.com/defunkt/version_sorter)
 * [Versionub](https://github.com/meh/versionub)
 
-The majority of these gems address the same functionality, that of bumping a version number. If those some provide rake tasks, other just the API, and a few go a step further handling commits and gem pushes at the same time. One a few actually focus on modeling a *version number*, though all have some sort of internal model no matter how simplistic. Only one appears to provide a model any more sophisticated than simepl comparison and accessing named components (major, minor, patch, etc.) -- SemVersion also has simple constraint testing. 
+The majority of these gems address the same functionality, that of bumping a version number. Some of those provide rake tasks to do so, others just the API, and a couple go a step further handling git commits and gem pushes as well. One a few actually focus on modeling a *version number*, though all have some sort of internal model no matter how simplistic. Only one appears to provide a model any more sophisticated than simple comparison and accessing named components (major, minor, patch, etc.). SemVersion also has simple constraint testing.
 
-It's too bad there is not more cooperation among gem developers. I think is an area in which the Perl community really has outshown others. Surely, in no small part to [CPAN](http://cpan.org) and the custom of naming libraries functionally, rather then creatively. 
+It's too bad there is not more cooperation among gem developers. I think this is an area in which the Perl community has shined. Surely in no small part to [CPAN](http://cpan.org) and the culture of naming libraries functionally, rather then creatively. 
 
-
+Still doesn't help me name mine.
 
 ----
 Note [Versionable](https://github.com/phs/versionable) is something different, and pretty neat.
