@@ -1,5 +1,10 @@
 7rans is self-taught coder who has been coding Ruby since 2002.
 
+## 2013
+
+* [[2013 01 04 The Plethora of Version Versions]]
+* [[2013 01 01 What Concerns]]
+
 ## 2012
 
 * [[2012 12 04 About those Refinements]]
