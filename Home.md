@@ -3,6 +3,7 @@
 ## 2013
 
 * [[2013 02 28 The End of Ruby]]
+* [[2013 03 08 Ruby Avoids Consistency like the Plague]]
 * [[2013 01 04 The Plethora of Version Versions]]
 * [[2013 01 01 What Concerns]]
 
