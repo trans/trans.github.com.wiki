@@ -1,3 +1,5 @@
+# Go Generic
+
 My Grandmother will often buy generic brands at the grocery to save a few dollars. A child of the depression, she knows the true value of a thing[1]. Go could take a lesson from her.
 
 Let me provide an example. Here is code to concat two array of string.[2]
