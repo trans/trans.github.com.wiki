@@ -13,7 +13,7 @@ rss   : true
 
 site:
   origin: git@github.com:trans/trans.github.com.git
-  stage: _site
+  folder: _site
 
 # no longer used, but we will leave it for now
 menu:

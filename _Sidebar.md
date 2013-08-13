@@ -1,0 +1,6 @@
+<b>Projects</b>
+<ul>
+<li><a href="http://rubyworks.github.com/facets">Ruby Facets</a></li>
+<li><a href="http://rubyworks.github.com/rubytest">Ruby Test</a></li>
+</ul>
+
