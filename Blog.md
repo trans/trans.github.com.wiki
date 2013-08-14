@@ -1,7 +1,3 @@
-***"No technology can ever be too arcane or complicated for the black t-shirt crowd."***  --Linus Torvalds
-
-***"I wear a white shirt."*** --trans
-
 ## 2013
 
 * [[2013 08 11 Drink Me]]
