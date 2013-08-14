@@ -1,22 +1,22 @@
-html { margin: 0; padding: 0; background: #fff; color: #222; background-attachment:fixed; background-color: #fff; }
+html { margin: 0; padding: 0; background: #fff; color: #222; background-attachment:fixed; background: url(/assets/images/bg.jpg) repeat #fff; }
 body{ padding: 0; margin: 0; }
 
 a { color: #225; }
 
 #container{
-  margin: 30px auto; padding: 10px; width: 710px; background: #fff; color: #222;
+  margin: 50px auto; padding: 10px; width: 710px; background: #fff; color: #222;
   border: 0px solid #aaa; border-radius: 0px; 
 }
 
 #header{
-  height: 50px; margin: 0; padding: 120px 15px 30px 15px; font-size: 36px; font-family: Jura, monospace; border-bottom: 1px solid #000; background: pink;
+  height: 50px; margin: 0; padding: 120px 15px 30px 15px; font-size: 36px; font-family: Jura, monospace; border-bottom: 1px solid #000; background: black; text-align: center;
 }
 #header h1 { margin-top: 20px; color: #55f; text-shadow: 0px 0px 10px #aaa; }
 #header h2 { color: #5f5; text-shadow: 0px 0px 5px black; padding: 5px 0 20px 15px; }
 
 #ad { padding: 25px 0; clear: both; }
 
-#content-wrapper { padding: 10px 15px 10px 10px; }
+#content-wrapper { padding: 0px 15px 10px 10px; }
 
 #content{ color: #111; padding: 20px; margin: 0; background: transparent; text-align: justify; }
 #content h1 { border-top: 0; padding-top: 0px; font-family: Jura, monospace; }

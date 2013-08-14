@@ -19,10 +19,6 @@ site:
 menu:
 - title: Home
   href: /
-- title: Projects
-  href: /Projects/
-- title: Tools
-  href: /Tools/
-- title: Reads
-  href: /Reads/
+- title: Blog
+  href: /Blog/
 
