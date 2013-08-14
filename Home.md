@@ -1,4 +1,6 @@
-7rans is self-taught coder who has been coding Ruby since 2002.
+**No technology can ever be too arcane or complicated for the black t-shirt crowd.**
+
+**I wear a white shirt.**
 
 ## 2013
 
