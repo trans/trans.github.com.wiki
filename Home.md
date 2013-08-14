@@ -1,6 +1,6 @@
-**No technology can ever be too arcane or complicated for the black t-shirt crowd.**
+***"No technology can ever be too arcane or complicated for the black t-shirt crowd."***  --Linus Torvalds
 
-**I wear a white shirt.**
+***"I wear a white shirt."*** --trans
 
 ## 2013
 
