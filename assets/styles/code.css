@@ -16,6 +16,7 @@ pre {
   padding: 11px 15px 12px;
 }
 
+/*
 pre::-webkit-scrollbar {
   height: 25px;
 }
@@ -35,6 +36,7 @@ pre::-webkit-scrollbar-thumb {
   -webkit-background-clip: padding-box;
   -webkit-border-radius: 12px;
 }
+*/
 
 p code,
 li code {

@@ -1,0 +1,46 @@
+/* Navigation Bar Style */
+
+#nav {
+	display: block;
+  padding: 20px;
+  color: #ccc;
+  height: 30px;
+  text-shadow: 2px 2px 2px #555;
+  background: #555;
+  margin: 0;
+  border-bottom: 1px solid #000;
+}
+
+#nav ul {
+	padding: 2px 2px 2px 2px;
+	margin: 3px 0px 0px;
+	white-space: nowrap;
+
+  list-style-type: none;
+  margin: 0;
+  padding: 0; 
+}
+
+#nav ul li {
+	display: inline;
+	list-style-type: none;
+  float: left;
+  padding: 5px 5px;
+  text-align: center;
+  border: 0px solid #fee;
+  margin: 2px; 
+}
+
+#nav ul li:hover{
+  background-color: #eee; 
+	color: black;
+}
+
+#nav ul li a {
+  font-size: 12pt;
+	color: #FFF;
+	font-weight: bold;
+	text-decoration: none;
+  text-shadow: 1px 1px 1px #000;
+}
+
