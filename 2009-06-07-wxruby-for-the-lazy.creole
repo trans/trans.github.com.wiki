@@ -13,11 +13,10 @@ The thing to notice, if you haven't caught it yet, is how calling <code>#search_
 
 For another example of building structures lazily, have a look at <a href="http://blade.nagaokaut.ac.jp/cgi-bin/scat.rb/ruby/ruby-talk/122593">my solution</a> for <a href="http://rubyquiz.com/quiz10.html">Ruby Quiz 10 - Crosswords</a>.
 
-
 <!--
-    title      : WxRuby for the Lazy
-    author     : trans
-    categories : [ruby, gui]
-    date       : 2009-06-07
-    layout     : post
+title  : WxRuby for the Lazy
+author : trans
+tags   : [ruby, gui]
+date   : 2009-06-07
+layout : post
 -->
