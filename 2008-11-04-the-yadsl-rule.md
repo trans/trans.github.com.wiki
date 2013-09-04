@@ -64,9 +64,10 @@ Don't worry, there's no new DSL to learn. And that's what makes my framework
 so very special. I'll keep you posted.
 
 
----
+<!--
 title      : The YADSL Rule
 author     : trans
 date       : 2008-11-04
 categories : [yadsl, dsl, ruby]
 layout     : post
+-->
