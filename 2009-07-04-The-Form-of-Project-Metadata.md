@@ -1,4 +1,4 @@
-# On Configuration Storage Format for Project Metadata
+# The Form of Project Metadata
 
 ## Ruby Script
 
