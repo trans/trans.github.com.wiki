@@ -11,7 +11,7 @@ Looks like the Ruby world is a fire with new DSLs for BDD/TDD. There's
 [Remarkable](http://github.com/carlosbrando/remarkable/tree/master),
 [Shoulda](http://www.thoughtbot.com/projects/shoulda/)
 ... woulda, coulda ... My word! So many choices. It's fitting that
-it's Thanksgiving, what we have here is a <i>cornicopia of framework</i>!!!
+it's Thanksgiving, what we have here is a <i>cornucopia of framework</i>!!!
 
 Uh... Okay, you'll have to forgive me. I get carried away.
 
@@ -24,7 +24,7 @@ gonna. I already have enough new stuff to learn and I'm not going to bother to
 learn another DSL when those I already know work just as well.
 
 So therein lies the serious downside to any new DSL. They require more brain
-cells. We're talking the old "learning yet another language" delemma here. I was
+cells. We're talking the old "learning yet another language" dilemma here. I was
 thinking about this today, and it strikes me as one of those cool rules we oft
 hear about. So I decided to 'writ' one for the occasion.
 
@@ -50,12 +50,12 @@ and Javscript development frameworks seem to have hit a New Cambrian Explosion.
 I don't see how we're supposed to keep up with it.
 I can only hope that my little rule might help to cool all
 this exuberance down a bit; so we can catch our breaths and take some time
-to consider the drenchal downpour of verbage that has befallen us.
+to consider the torrential downpour of verbiage that has befallen us.
 
 Of course, the real problem may be that too many people want to make YANFT
 (Yet Another Name For Themselves).
 
-I sware to you. I'm not one of them. But I will be introducing my own Ruby
+I swear to you. I'm not one of them. But I will be introducing my own Ruby
 test framework soon.
 
 No. I'm not kidding.
