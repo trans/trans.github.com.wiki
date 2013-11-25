@@ -1,10 +1,19 @@
-# Ruby AOP Made Easy
+---
+title: Ruby AOP Made Simple
+author:
+  name: trans
+date: 2010-10-13
+categories: [aop, cuts, ruby]
+layout: post
+---
+
+# Ruby AOP Made Simple
 
 ## Quick Recap
 
 Aspect Oriented Programming (AOP) is a topic I have spent a fair amount of
 time contemplating. I, along with Peter VanBroekhoven, developed
-the concept of Cut-based AOP back in `05-`06. A limited "toy" implementation of
+the concept of Cut-based AOP back in 2005-2006. A limited "toy" implementation of
 which can be had by installing the `cuts` gem. The basic idea behind Cut-based
 AOP is the <i>transparent subclass</i>, a.k.a. the _cut_, which is essentially
 a subclass that subsumes the role of the class it effects without the programmer
@@ -17,7 +26,7 @@ an easier approach would be to forgo the Cut class and simply allow modules
 to be "prepended" to the class or module to which they are applied. So for
 instance we might write:
 
-```ruby
+``` ruby
     class C
       def x(s); "#{s}" ; end
     end
@@ -45,7 +54,7 @@ extending Ruby in any special way. The trick is simply to design classes
 and module to be "AOP-ready". Here is an example of the above using nothing
 more than standard Ruby.
 
-```ruby
+``` ruby
     class C
       module Joinable
         def x(s); "#{s}" ; end
@@ -81,7 +90,7 @@ in which case we would need in include them in Joinable itself, e.g.
 
 We could facilitate this will a little bit of Ruby magic.
 
-```ruby
+``` ruby
     class Module
       alias_method :_include, :include
 
@@ -108,9 +117,3 @@ This is a very simplistic implementation, but a robust implementation would
 be only slightly more complex. Now, as along as we use <code>Joinable</code>,
 we can use #prepend.
 
----
-title      : Ruby AOP Made Simple
-author     : trans
-date       : 2010-10-13
-categories : [aop, cuts, ruby]
-layout     : post

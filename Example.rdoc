@@ -1,3 +1,0 @@
-This is an example.
-
-<!-- Is this visible? -->
