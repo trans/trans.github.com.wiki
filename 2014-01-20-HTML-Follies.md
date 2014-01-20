@@ -36,3 +36,23 @@ Padding should not add width. If the width of an element is specified and a padd
 Thankfully this has been addressed in the latest HTML version. *Hallelujah!* ...
 
 
+## Open Semantics
+
+Lastly, the ultimate end point of the development of HTML is to separate the markup of structure from that of the meaning of the tags. This is in fact what the W3C was attempting with XML and XSLT. But that approach failed. It was too complicated. A new approach using CSS instead of XSLT could do better.
+
+    <chapter>
+      <p>...</p>
+    </chapter>
+
+Chapter isn't a recognized tag. But the CSS could be used to identify it.
+
+  chapter {
+    tag: section
+  }
+
+Thus the CSS informs the document to treat `chapter` tags as if they were `section` tags.
+
+Current the W3C's solution to this is Web Components. And while some of the Web Components specification is needed for more complex problems. It is still has a piss poor interface, and is a complete overkill for simple cases like the one above.
+
+
+
