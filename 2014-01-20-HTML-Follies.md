@@ -15,17 +15,24 @@ Presently HTML authors must handle the titling of sections as follows:
       <p>...</p>
     </section>
 
-We assume here that the author was at least wise enough to put the header in the section and not above it. But why `h2` (which is a common choice)? Why not `h1` or `h3`? Well, there is no real reason. The document creator simply choose `h2` b/c it was in a range of the size of header he setup in the CSS. Therein lies a clear failure of design. The element is not being selected semantically.
-
-The proper design would be:
+We assume here that the author was at least wise enough to put the header in the section and not above it. But why `h2` (which is a common choice)? Why not `h1` or `h3`? Well, there is no real reason. The document creator simply choose `h2` because it was in suitable font size as setup in the CSS. And therein lies a clear failure of design. The element is not being selected semantically. A proper design would be:
 
     <section>
       <title>New Chapter</title>
       <p>...</p>
     </section>
 
-Alas, HTML has no `title` element (outside of the header). We could argue for a numberless `h` instead --it amounts to essentially the same thing, but the term `title` is much more telling. Likewise `subtitle` is much more telling than any `h2` or `h3`.
+Alas, HTML has no `title` element (outside of `head`). We could argue for a numberless `h` instead, but it amounts to essentially the same thing. Yet the term `title` is much more telling. Likewise `subtitle` is much more telling than any `h2` or `h3`.
 
-Are best course of action, if we can have a title tag (maybe `t` for short?) is to always use `h1`. Use `h2` for subtitles. Headers of 3-6 should rarely, if ever, of use.
+**What to do now?** Our best course of action is to always use `h1` for titles and use `h2` for subtitles. Headers `h3`-`h6` should rarely, if ever, be of any use.
+
+
+## Padding Undermines Width
+
+Technically this is a CSS issue, but these days it's not reasonable to separate it from HTML. The two are intractably linked. 
+
+Padding should not add width. If the width of an element is specified and a padding is added, then the inner width should reduce accordingly.
+
+Thankfully this has been addressed in the latest HTML version. *Hallelujah!* ...
 
 
