@@ -1,3 +1,7 @@
+## 2014
+
+* [[2014 06 17 My Critique of Elixir]]
+
 ## 2013
 
 * [[2013 08 11 Drink Me]]
