@@ -2,6 +2,8 @@
 
 ***"I wear a white shirt."*** --Trans
 
+[[Projects]]
+
 ## 2014
 
 * [[2014 06 17 My Critique of Elixir]]
