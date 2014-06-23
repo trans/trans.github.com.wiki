@@ -1,12 +1,3 @@
----
-title: Ruby AOP Made Simple
-author:
-  name: trans
-date: 2010-10-13
-categories: [aop, cuts, ruby]
-layout: post
----
-
 # Ruby AOP Made Simple
 
 ## Quick Recap
@@ -117,3 +108,11 @@ This is a very simplistic implementation, but a robust implementation would
 be only slightly more complex. Now, as along as we use <code>Joinable</code>,
 we can use #prepend.
 
+<!-- ---
+title: Ruby AOP Made Simple
+author:
+  name: trans
+date: 2010-10-13
+categories: [aop, cuts, ruby]
+layout: post
+-->

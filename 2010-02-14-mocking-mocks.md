@@ -178,3 +178,4 @@ author     : trans
 date       : 2010-02-14
 categories : [tdd, bdd, test, mock]
 layout     : post
+---
