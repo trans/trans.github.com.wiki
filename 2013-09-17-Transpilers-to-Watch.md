@@ -1,4 +1,4 @@
-# Transpilers to Watch
+# Transpilers are the new Black (Coffeescript)
 
 [CoffeeScript](http://coffeescript.org) is fairly ubiquitous technology these days --a *transpiler* that converts it's own, much nicer language into Javascript, which can then be run via Node.js or on the Web. But it's not the only fish in this sea. Here are three similar projects that look very promising.
 
