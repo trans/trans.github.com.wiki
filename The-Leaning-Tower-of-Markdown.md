@@ -4,6 +4,6 @@ You would think that any reasonable human being endeavoring to invent a light-we
     To be underlined is your sole pursue.
     But regulated to lean, like an Italian Pisa
     it would seem, never to truly be
-    a truly proper under-ing.
+    a truly proper underling. Oh, the irony.
 
 By the way Redcarpet, Github's markdown parser, does support an `:underline` configuration option. It sure would be _nice_ if they _turned it on_ for Github.
