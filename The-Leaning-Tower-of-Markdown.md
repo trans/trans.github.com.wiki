@@ -1,4 +1,4 @@
-You would think that any reasonable human being endeavoring to invent a light-weight markup format, would look at some markup like `_foo_` and naturally conclude without a seconds thought, that if it were to do anything as all it would be rendered as an underlined <u>foo</u>. But apparently if happen to be John Gruber, the creator of Markdown, the most popular markup format in use today. That cold case of obviousness is somehow completely wrong. Gruber instead decided it should do the exact same italic emphases as `*foo*`. 
+You would think that any reasonable human being endeavoring to invent a light-weight markup format, would look at some markup like `_foo_` and naturally conclude without a seconds thought, that if it were to do anything at all it would render as an underlined <u>foo</u>. But apparently if happen to be John Gruber, the creator of Markdown, the most popular markup format in use today. That cold case of obviousness is somehow completely wrong. Gruber instead decided it should do the exact same italic emphases as `*foo*`. 
 
     Sad little _foo_. How sad for you.
     To be underlined is your sole pursue.
