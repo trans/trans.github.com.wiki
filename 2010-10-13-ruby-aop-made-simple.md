@@ -1,7 +1,6 @@
-```
+```---
 title: Ruby AOP Made Simple
-author:
-  name: trans
+author: trans
 date: 2010-10-13
 categories: [aop, cuts, ruby]
 layout: post
