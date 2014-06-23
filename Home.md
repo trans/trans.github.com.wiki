@@ -1,7 +1,3 @@
-***"No technology can ever be too arcane or complicated for the black t-shirt crowd."***  --Linus Torvalds
-
-***"I wear a white shirt."*** --Trans
-
 [[Projects]]
 
 ## 2014
@@ -95,34 +91,3 @@
 * [[2006 08 17 Main is a DRY Pain]]
 * [[2006 07 23 Taming the File System Zoo]]
 * [[2006 07 22 From Singleton to Legion]]
-
-## Reading
-
-These are some of the programming websites I peruse.
-
-[![Ruby Inside](http://www.rubyinside.com/wp-content/themes/rubyinside2009/images/logo2.png)](http://rubyinside.com/)
-
-
-
-## Languages
-
-Programming languages I am proficient in and actively learning.
-
-[![Ruby](http://trans.github.com/media/ruby-lang.png)](http://ruby-lang.org)
-
-[![Node.js](http://trans.github.com/media/node-js.png)](http://nodejs.org/)
-
-[![Elixir](http://trans.github.com/media/elixir-lang.png)](http://http://elixir-lang.org/)
-
-[![Go](http://trans.github.com/media/golang.png)](http://golang.org/)
-
-
-## Tools
-
-Tools and Libraries I use extensively.
-
-[![GitHub](http://trans.github.com/media/github-logo.png)](http://github.org)
-
-[![jQuery](http://trans.github.com/media/jquery-logo.gif)](http://jquery.com)
-
-[![Cucumber](http://trans.github.com/media/cuke_logo.png)](http://cukes.info)
