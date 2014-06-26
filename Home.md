@@ -2,6 +2,7 @@ More [[About]] Me
 
 ## 2014
 
+* [[2014 06 25 YAML Logic]]
 * [[2014 06 17 My Critique of Elixir]]
 
 ## 2013
