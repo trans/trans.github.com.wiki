@@ -23,4 +23,4 @@ example: !and
 
 And that about wraps it up. 
 
-Has anyone else come across a need for this sort of thing. Any ideas for improvements? Any caveats I overlooked?
+Has anyone else come across a need for this sort of thing? Any ideas for improvements? Any caveats I overlooked?
