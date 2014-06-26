@@ -4,7 +4,7 @@ When designing YES, YAML Easy Schema, it became clear that the specification wou
 
 Eventually I realized that it was in fact possible. The trick was to use special logical types: `!and` and `!or`. Then it is easy enough to create logical graphs.
 
-```
+```yaml
 example: !and
   - this
   - that
@@ -15,7 +15,7 @@ example: !and
 
 In addition we can add a `!not` type.
 
-```
+```yaml
 example: !and
   - this
   - !not that
