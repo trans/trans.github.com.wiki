@@ -1,4 +1,4 @@
-What I want my computer to do the following:
+I wish my computer was more integrated. There are a number of things I want it to do right "out-of-the-box" and I want them all to come to me through a single integrated interface.
 
 * Authenticate id
 * Manage privacy
@@ -10,33 +10,13 @@ What I want my computer to do the following:
 * Translate other languages
 * Search and Surf Internet
 * File Manager (Advanced)
-* Play music (personal and internet stations)
+* Play music  (personal and internet stations)
+* Play and movies (personal and internet stations)
 * Show pictures
-  * Multiple i/o Dropbox, Google Drive, Local ?
-
-Premium modules
-
+  * Multiple sources such as Dropbox, Google Drive and Local
 * Edit Photos
 * Vector Drawing (has own tools interface)
 
-## Interface
+Ultimately everything should be voice driven. Voice commands are translated into a set of objectives. The user can see these objectives in simple command form and decide if it is acceptable. And that's key --everything should be scriptable.
 
-Everything should be voice driven. Voice commands are translated into a set of objectives. The user can see these objectives in simple command form and decide if it is acceptable. 
-
-## Implementation
-
-Each module shall be written to a shared interchange specification. 
-Messages are sent via JSON (or JSONP) and results received.
-Some results contain caching *functors* which perform the same function as the original call.
-The cache allows light-weight functionality to be hosted cost-effectively, without bandwidth saturation.
-
-So for example, say I want to provide a photo effect algorithm.
-
-```
----
-input:
-  - uri: *.jpg *.png
-  - return-type:
-output:
-  - File .jpg .png
-
+I wonder if we will ever have anything like.
