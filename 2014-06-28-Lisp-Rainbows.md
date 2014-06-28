@@ -10,3 +10,5 @@ Perhaps it's just me. Perhaps I am the only one that has trouble following all t
 Now, assuming that others do in fact have the same difficulty has it not occurred the creators of syntax highlighting for Lisp, that maybe it would be a good idea to color coordinate the parentheticals?
 
 ![Lisp the Rainbow](media/lisp-highlight.png)
+
+Oh, yea. Taste that Rainbow!
