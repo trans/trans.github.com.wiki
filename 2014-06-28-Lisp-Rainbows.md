@@ -9,6 +9,6 @@ I always thought Skittles and Lisp should have more in common. Perhaps it's just
 
 Now, assuming that others do in fact have the same difficulty (and love for Skittles) has it not occurred any of the creators of syntax highlighting for Lisp, that perhaps it would be a good idea to color coordinate the parentheticals?
 
-![Lisp the Rainbow](/media/lisp-highlight.png)
+![Lisp the Rainbow](https://trans.github.io/media/lisp-highlight.png)
 
 Oh, yea. You can almost taste that Rainbow!
