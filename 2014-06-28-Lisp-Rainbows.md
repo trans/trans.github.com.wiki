@@ -11,4 +11,4 @@ Now, assuming that others do in fact have the same difficulty (and love for Skit
 
 ![Lisp the Rainbow](media/lisp-highlight.png)
 
-Oh, yea. You can almost taste the Rainbow!
+Oh, yea. You can almost taste that Rainbow!
