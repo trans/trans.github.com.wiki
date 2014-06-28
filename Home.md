@@ -5,11 +5,11 @@ More [[About]] Me
 * [[2014 06 28 Lisp Rainbows]]
 * [[2014 06 27 The Leaning Tower of Markdown]]
 * [[2014 06 25 YAML Logic]]
-* [[2014 06 17 My Critique of Elixir]]
+* [[2014 06 17 Drink Me]]
 
 ## 2013
 
-* [[2013 08 11 Drink Me]]
+* [[2013 08 11 Hardly Functional]]
 * [[2012 08 07 Going Generic]]
 * [[2013 08 06 Should You Go]]
 * [[2013 02 28 The End of Ruby]]
