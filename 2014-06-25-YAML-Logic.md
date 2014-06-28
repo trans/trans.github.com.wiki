@@ -1,4 +1,4 @@
-# YAML Logic
+# Expressing Logical Relations in YAML
 
 When designing YES, YAML Easy Schema, it became clear that the specification would have to support logical relationships. Now, that seems a rather tricky thing to try to express in YAML. And my first thought was that I'd have to resort to some level of string parsing, which did not sit well with me. I wanted the whole spec to be YAML all the way down.
 
