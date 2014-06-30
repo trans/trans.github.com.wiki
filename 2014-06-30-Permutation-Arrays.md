@@ -19,22 +19,24 @@ The permutations above are simply listed in numerical sort order, but there are 
 
 A more serious obstruction to this idea is the size of permutation numbers. They grow at a factorial rate in proportion to the size of the collection. So, for instance, an array with just 50 items would require a 256-bit number, or so, to enumerate all it's possible permutations. This is rather huge, albeit doable. It would be nice if there were a way to limit the number of possible permutations to a workable subset, but that might not be possible without degrading performance unacceptably. But at this point, this is conjecture. The more pressing issue is to determine if it is even possible to quickly calculate these permutation numbers. In particular we need these functions:
 
+```pascal
     : perm ( int+ ) ;
     : index ( int+ ) ;
     : offset ( int+ ) ;
 
-    ; given a permutation number and a positional index get the memory offset
-    : offset ( perm index -> offset )
+    (* given a permutation number and an insertion index return the new permutation number *)
+    : insert_perm ( perm index offset -> perm )
 
-    ; given a permutation number and an insertion index return the new permutation number
-    : insert-perm ( perm index offset -> perm )
+    (* given a permutation number and a deletion index return the new permutation number *)
+    : delete_perm ( perm index offset -> perm )
 
-    ; given a permutation number and a deletion index return the new permutation number
-    : delete-perm ( perm index offset -> perm )
-
-    ; given a permutation return the corresponding sequence of ordered offsets,
-    ; preferably this will return a stream, but an array would be acceptable
+    (* given a permutation return the corresponding sequence of ordered offsets,
+       preferably this will return a stream, but an array would be acceptable    *)
     : order ( perm -> stream )
+
+    (* given a permutation number and a positional index get the memory offset *)
+    : offset ( perm index -> offset )
+```
 
 I imagine that to do this we need to have an ordering of permutations best suited to our requirements of insertion and deletion. To ease our problem we can think in terms of a stack where every new entry will always be pushed to the top of the allocated memory, regardless of it's actual index in the collection.
 
@@ -53,9 +55,11 @@ Numerical sort order is not however an optimal formula for the permutations beca
 
 So why does this ordering work so well for us. Because we always working from one end of the physical memory, an insertion or deletion can be thought of as sequence swaps working from the end to the target index. A simple illustration will clarify. Say we have a four element array with one unallocated slot and we wish to insert a new element into the middle. We can transition the unallocated slot into the middle of the array one step at a time, swapping adjacent elements.
 
-   _ 1 2 3 4  ->  1 _ 2 3 4  ->  1 2 _ 3 4
+    _ 1 2 3 4  ->  1 _ 2 3 4  ->  1 2 _ 3 4
 
 But in our case we don't want to do that with physical memory, but rather our permutation number. The Steinhaus–Johnson–Trotter algorithm makes that very simple --just add the number of places to get the new permutation, or subtract in the case of deletion. The only bit of complexity we must contend with is when we wrap around the end positions.
+
+This covers are first two functions, `insertperm` and `deleteperm`. Now we just need to figure out the last two, if possible.
 
 
 * [1](http://mathlesstraveled.com/2013/01/03/the-steinhaus-johnson-trotter-algorithm/)
