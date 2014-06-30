@@ -32,6 +32,10 @@ A more serious obstruction to this idea is the size of permutation numbers. They
     ; given a permutation number and a deletion index return the new permutation number
     : delete-perm ( perm index offset -> perm )
 
+    ; given a permutation return the corresponding sequence of ordered offsets,
+    ; preferably this will return a stream, but an array would be acceptable
+    : order ( perm -> stream )
+
 I imagine that to do this we need to have an ordering of permutations best suited to our requirements of insertion and deletion. To ease our problem we can think in terms of a stack where every new entry will always be pushed to the top of the allocated memory, regardless of it's actual index in the collection.
 
 We know that the insertion of element in an array will physically require the positions of all subsequent elements to shifted down a slot, and the opposite for deletion. So with regards to a permutation every entry with a value great than the index's must be incremented by one, or subtracted for deletion. 
