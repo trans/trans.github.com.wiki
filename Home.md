@@ -2,7 +2,7 @@ More [[About]] Me
 
 ## 2014
 
-* [[2014 06 39 Permutation Arrays]]
+* [[2014 06 30 Permutation Arrays]]
 * [[2014 06 28 Lisp Rainbows]]
 * [[2014 06 27 The Leaning Tower of Markdown]]
 * [[2014 06 25 YAML Logic]]
