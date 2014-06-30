@@ -59,7 +59,8 @@ So why does this ordering work so well for us. Because we always working from on
 
 But in our case we don't want to do that with physical memory, but rather our permutation number. The Steinhaus–Johnson–Trotter algorithm makes that very simple --just add the number of places to get the new permutation, or subtract in the case of deletion. The only bit of complexity we must contend with is when we wrap around the end positions.
 
-This covers are first two functions, `insertperm` and `deleteperm`. Now we just need to figure out the last two, if possible.
+This covers are first two functions, `insertperm` and `deleteperm`. Now we just need to figure out the last two. These may prove more problematic, but if the `order` function can computed then the offset function can at least be created from it, albeit maybe not as fast as need. The naive way to calculate the `order` function is to generate all the possible permutation up to the given number. But this is astronomically inefficient. An array with a mere twenty elements could require a year to work out. Obviously that isn't going to work. We need a function that an deduce the sequence from the number itself.
+
 
 
 * [1](http://mathlesstraveled.com/2013/01/03/the-steinhaus-johnson-trotter-algorithm/)
