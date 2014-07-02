@@ -34,7 +34,7 @@ A more serious obstruction to this idea is the size of permutation numbers. They
 
 (* given a permutation return the corresponding sequence of ordered offsets,
    preferably this will return a stream, but an array would be acceptable    *)
-: order ( perm -> stream )
+: sequence ( perm -> stream )
 
 (* given a permutation number and a positional index get the memory offset *)
 : offset ( perm index -> offset )
@@ -53,18 +53,28 @@ We know that the insertion of element in an array will physically require the po
 
 In the above `_` is our unallocated space. Interestingly, adding an element to the top of the array does not change the permutation number, only the size.
 
-Numerical sort order is not however an optimal formula for the permutations because we require numbers that have a relative relationship that can be quickly calculated from one another. As it turns out, the perfect sequencing was figured out quite a long time ago. It was already known to 17th-century English [change ringers](http://en.wikipedia.org/wiki/Change_ringing). In modern times it is known as the Steinhaus–Johnson–Trotter algorithm[1][2][3]. The algorithm fits our needs because it generates an ordering on all the permutations of a given sequence with the property that any two consecutive permutations in its output differ by swapping two adjacent values.
+Numerical sort order is not however an optimal formula for the permutations because we require numbers that have a relative relationship that can be quickly calculated from one another. As it turns out, a nearly perfect sequencing was figured out quite a long time ago. It was already known to 17th-century English [change ringers](http://en.wikipedia.org/wiki/Change_ringing). In modern times it is known as the [Steinhaus–Johnson–Trotter algorithm](http://en.wikipedia.org/wiki/Steinhaus%E2%80%93Johnson%E2%80%93Trotter_algorithm)[1](http://mathlesstraveled.com/2013/01/03/the-steinhaus-johnson-trotter-algorithm/)[2](http://www.cut-the-knot.org/Curriculum/Combinatorics/JohnsonTrotter.shtml). The algorithm is a close fit for our needs because it generates an ordering on all the permutations of a given sequence with the property that any two consecutive permutations differ by swapping two adjacent values.
 
-So why does this ordering work so well for us. Because we always working from one end of the physical memory, an insertion or deletion can be thought of as sequence swaps working from the end to the target index. A simple illustration will clarify. Say we have a four element array with one unallocated slot and we wish to insert a new element into the middle. We can transition the unallocated slot into the middle of the array one step at a time, swapping adjacent elements.
+So why does this ordering work so well for us? Because we are always working from one end of the physical memory, and insertion or deletion can be thought of as sequence of swaps working from the end of the sequence to the target index. A simple illustration will clarify. Say we have a four element array with one unallocated slot and we wish to insert a new element into the middle of the array. We can transition the unallocated slot into the middle of the array one step at a time, swapping adjacent elements.
 
     [ _ 1 2 3 4 ]  ->  [ 1 _ 2 3 4 ]  ->  [ 1 2 _ 3 4 ]
 
-But in our case we don't want to do that with physical memory, but rather our permutation number. The Steinhaus–Johnson–Trotter algorithm makes that very simple --just add the number of places to get the new permutation, or subtract in the case of deletion. The only bit of complexity we must contend with is when we wrap around the end positions.
+But in our case we don't want to do that with physical memory, but rather our permutation number. If the permutations number are in order of adjacent transpositions, as the are in the Steinhaus–Johnson–Trotter algorithm, then it should be simple matter of adding the number of places for an insert, or subtracting them for a deletion to get the new permutation number.
 
-This covers are first two functions, `insertperm` and `deleteperm`. Now we just need to figure out the last two. These may prove more problematic, but if the `order` function can computed then the offset function can at least be created from it, albeit maybe not as fast as need. The naive way to calculate the `order` function is to generate all the possible permutation up to the given number. But this is astronomically inefficient. An array with a mere twenty elements could require a year to work out. Obviously that isn't going to work. We need a function that an deduce the sequence from the number itself.
+Unfortunately the Steinhaus–Johnson–Trotter algorithm isn't quite as ideal as might prefer because every other set of transitions moves in the opposite direction. It would be better if they always moved in the same direction. If Steinhaus, Johnson or Trotter has thought to consider the the sequence a loop, such that the last element was but a single transition for the first, then they may have well made a better algorithm for us. As it stands we will wither have to determine which direction any permutation number is facing via its modulo with regards to the size, or figure out a variant to the algorithm. Let call it the Trans-Steinhaus–Johnson–Trotter algorithm.
+
+    SJT   TSJT
+    123   123
+    132   132
+    312   312
+    321   213
+    231   231
+    213   321
+
+In either case, the function to determine insert permutation number and the delete permutation number is relatively trivial. 
+
+The remaining difficulty is in calculating the sequence and offset functions. These may prove more a bit more difficult, but if the `sequence` function can computed then the offset function can at least be created from it. The real salient question is, how fast? The naive way to calculate the `sequence` function is to generate all the possible permutation up to the given number. We know how to do that. But this is preposterously inefficient. An array with a mere twenty elements could require weeks of computation. Obviously that isn't going to work. We need a function that can deduce the sequence from the number itself. As it turns out, it is [possible](http://sevaa.home.sprynet.com/text/permu1.html), at least for a certain ordering of the permutations. Whether it can be done for our ordering of permutations I have yet to determine, but it seems likely. However, it may be a O(n) computation. It were the only means to determine the <i>i</i>th offset in the sequence then it would not be sufficient for fast random access. But if it were possible to construct the sequence, or get the <i>i</i>th offset, in O(log n) time, then it would be very feasible. In fact, because the algorithm is independent of the actual memory it could be built into hardware and calculated extremely quickly. Of course so much the better if there is an O(1) algorithm for calculating the offset, but I suspect that is unlikely.
+
+The end result of such a structure would allow for O(1) insert, O(1) delete and O(log n) lookup in software, or the equivalent of O(1) lookup if accelerated in hardware --in effect, the **perfect data structure**. It's only caveat is still memory allocation. But there are effective strategies for dealing with this that would have only a small effect on overall performance, e.g [Hashed Array Trees](), and would also be beneficial in providing a means of persistence for functional languages.
 
 
-
-* 1 http://mathlesstraveled.com/2013/01/03/the-steinhaus-johnson-trotter-algorithm/
-* 2 http://en.wikipedia.org/wiki/Steinhaus%E2%80%93Johnson%E2%80%93Trotter_algorithm
-* 3 http://www.cut-the-knot.org/Curriculum/Combinatorics/JohnsonTrotter.shtml
