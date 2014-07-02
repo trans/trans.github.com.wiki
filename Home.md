@@ -2,7 +2,6 @@ More [[About]] Me
 
 ## 2014
 
-* [[2014 07 02 N-Dimensional Linked Lists]]
 * [[2014 06 30 Permutation Arrays]]
 * [[2014 06 28 Lisp Rainbows]]
 * [[2014 06 27 The Leaning Tower of Markdown]]
