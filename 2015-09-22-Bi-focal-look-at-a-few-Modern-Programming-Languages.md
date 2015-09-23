@@ -19,6 +19,9 @@ I want to like Haskell. I get the beauty of the theory (although my grasp of the
 The better alternative is Elixir. Elixir is a brethren of Erlang, and like Erlang, it is a very pragmatic functional language built on top of a rock solid virtual machine language (BEAM VM). It is also naturally
 concurrent, as the actor model is built in to its design. So while it may not be the fastest language around in terms of raw speed, it often makes up for it by automatically taking advantage of multiple processors. (I was blown away when an Elixir version of a program I wrote was 6x faster than the Go version.) As with Haskell, Elixir is a functional language, which means proficiency will take some time. Even then expect to take a little longer to work out problems in a functional way.
 
-## Clojure, Not ?
+## Clojure, Not Scala
 
-...
+First let me say that I am not against Scala. Indeed I would otherwise say, "Scala, not Java". And if you are coming from Java and don't have any desire to jump from the object-oriented camp to the functional camp, then Scala is ticket. But, if you are interested in making that jump than Clojure is the choice de jure.
+
+Clojure is remarkable on a number of counts. Its is purely functional, all data structures are immutable, it targets the JVM, but it can also target the CLR and JavaScript, and if you are already familiar with Lisp it's an easy transition.
+
