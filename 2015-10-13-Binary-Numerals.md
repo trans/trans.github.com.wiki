@@ -4,10 +4,10 @@ One of my many fascinations, the study of counting systems has led to me embrace
 
 We start with base-4 itself. The representation is quite simple. Zero is represented with an `X`, one is represented with a character resembling a `C`, two is simply the reverse -- a backwards `C`, and finally three is similar to an `O`. 
 
-   .   .    .---.    .---.    .---.
-    \ /     |            |    |   |
-    / \     |            |    |   |
-   '   '    '---'    '---'    '---'
+    .   .    .---.    .---.    .---.
+     \ /     |            |    |   |
+     / \     |            |    |   |
+    '   '    '---'    '---'    '---'
 
 It is is not already obvious by looking at the symbols, the trick is that the side walls of the figures represent the binary places. Since `X` has no sidewalls it is zero; one has only the left sidewall; two the right sidewall; and, of course, `O` has both.
 
@@ -16,26 +16,26 @@ It is is not already obvious by looking at the symbols, the trick is that the si
 
 Now let us turn to base-16, or hexadecimal.
 
-   .   .     .       .---.    .---.
-    \ /       \          |    |   |
-     X      '--\         |    |   |
-    / \     |            |    |   |
-   '   '    '---'    '---'    '---'
+    .   .     .       .---.    .---.
+     \ /       \          |    |   |
+      X      '--\         |    |   |
+     / \     |            |    |   |
+    '   '    '---'    '---'    '---'
 
-   .   .    .---.    .---.    .---.
-    \ /     |            |    |   |
-     X      |            |    |   |
-    / \     |            |    |   |
-   '   '    '---'    '---'    '---'
+    .   .    .---.    .---.    .---.
+     \ /     |            |    |   |
+      X      |            |    |   |
+     / \     |            |    |   |
+    '   '    '---'    '---'    '---'
 
-   .   .    .---.    .---.    .---.
-    \ /     |            |    |   |
-     X      |            |    |   |
-    / \     |            |    |   |
-   '   '    '---'    '---'    '---'
+    .   .    .---.    .---.    .---.
+     \ /     |            |    |   |
+      X      |            |    |   |
+     / \     |            |    |   |
+    '   '    '---'    '---'    '---'
 
-   .   .    .---.    .---.    .---.
-    \ /     |            |    |   |
-     X      |            |    |   |
-    / \     |            |    |   |
-   '   '    '---'    '---'    '---'
+    .   .    .---.    .---.    .---.
+     \ /     |            |    |   |
+      X      |            |    |   |
+     / \     |            |    |   |
+    '   '    '---'    '---'    '---'
