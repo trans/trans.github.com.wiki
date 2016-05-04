@@ -72,6 +72,9 @@ An executable file called `mygin` appears and I simply run it.
 
     $ ./mygin
 
+Surf to http://localhost:8080/ping and the Gin server will happily serve up a JSON
+message `{ message: "pong" }`.
+
 ## Ignition with Phoenix
 
 Phoenix, unlike Gin, is a full-stack framework, and it shows. While it wasn't much more
@@ -82,3 +85,52 @@ down from the Hex.pm package manager. And on top of all that it uses (albeit opt
 if you really want) [brunch.io]() which needs [node.js] with [npm] and a slew of
 npm modules too. All said, I'd estimate well over 100 new packages were installed.
 
+So in order...
+
+    $ wget https://packages.erlang-solutions.com/erlang-solutions_1.0_all.deb
+    $ sudo dpkg -i erlang-solutions_1.0_all.deb
+    $ rm erlang-solutions_1.0_all.deb
+    $ sudo apt-get update
+    $ sudo apt-get install esl-erlang
+
+    $ sudo apt-get install elixir
+    $ sudo apt-get install postgresql postgresql-contrib
+    $ sudo apt-get install inotify-tools
+    $ sudo apt-get install nodejs-legacy
+    $ sudo apt-get install npm
+
+    $ mix local.hex
+    $ mix archive.install https://github.com/phoenixframework/archives/raw/master/phoenix_new.ez
+    $ mix phoenix.new hello_phoenix
+    $ cd hello_phoenix
+    $ npm install
+
+Note, I was a little disappointed to see Hex.pm install modules into `~/.hex` instead of `~/.local/lib/hex`.
+How long is it going to take for XDG Directory standards to finally be adhered to by all? Of course, `npm`
+does the same damn thing in `~/.npm`, but at least they don't end up in `~/node_modules` anymore.
+
+Before going any further we need to make sure the database is accessible. The simplest way is just to
+set the postgres database password to `postgres`. Obviously that is something to be change in the
+future, but it will suffice for the moment. If you want to make the password something else you will
+have to edit the `config/dev.exs` file too.
+ 
+    $ sudo -u postgres psql postgres
+    # \password postgres
+    postgres
+    postgres
+    # \q
+
+Now, we are almost there (***phew***).
+
+    $ mix ecto.create
+
+Wee! More packages. But finally...
+
+    $ mix phoenix.server
+
+And the server reports:
+
+    [info] Running HelloPhoenix.Endpoint with Cowboy using http on port 4000
+    04 May 12:36:55 - info: compiled 5 files into 2 files, copied 3 in 545ms
+
+Now just surf over to http://localhost:4000/ and a nice Phoenix intro screen appears.
