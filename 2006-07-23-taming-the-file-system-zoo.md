@@ -1,4 +1,8 @@
-# Taming the File System Zoo
+<!-- ---
+title: Taming Ruby's File System Zoo
+description: Why does Ruby have so many classes and modules for file access?
+date: "2006-07-23"
+-->
 
 I'm not quite sure I undestand why we have all these classes and modules: `Dir`, `File`, `FileUtils`, `FileTest` and `Pathname`. I understand what each does, of course, but I don't understand why the clearly related functionality has been spread about. I think a single `FileSystem` class or module would be in
 order --a system we could use in much the same manner as we use the command shell to work with a file system.

@@ -1,4 +1,7 @@
-# Main is a DRY Pain
+<!-- ---
+title: Main is a DRY Pain
+date: "2006-08-17"
+-->
 
 I have a module that depends on define_method and ancestors. It works great when I include it in other modules or classes. But if I try including it into the toplevel it fails miserably.
 
