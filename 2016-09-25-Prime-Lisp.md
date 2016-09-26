@@ -46,7 +46,7 @@ Not very elegant, I admit, but it has some neat ramifications. Not only are func
 But wait wait! There's more! My silliness knows few bounds. To respiffy the unspiffiness we've created (yea, I'm dragging you into this), let's get typologically moder already and *italicize* atoms ending in `'` and **bold** those shadowed. Our examples would then look like like
 
 <pre>
-    (<i>mapc</i> print (<b>a</b> <b>b</b> <b>c</b> <b>d</b>))
+    (<b>mapc</b> print (<i>a</i> <i>b</i> <i>c</i> <i>d</i>))
 </pre>
 
 Well isn't that special. Btw if you are wonder why we even bothered to put the punctuation marks after the words instead of before. It makes it easier to handle in a text editor, you won't be able to see these marks but they will act like they are there. Backspacing over the invisible `'` or `_`, will change the format. Get it? Am I crazy or what?
